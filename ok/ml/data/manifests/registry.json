@@ -1,0 +1,68 @@
+{
+  "schema_version": "1",
+  "datasets": [
+    {
+      "dataset_id": "cassava-leaf-disease-classification-2020",
+      "version": "kaggle-competition-2020",
+      "publisher": "Makerere University AI Lab / Kaggle competition host",
+      "original_url": "https://www.kaggle.com/competitions/cassava-leaf-disease-classification/data",
+      "country": "Uganda",
+      "collection_context": "Regular survey; most images crowdsourced from farmers' gardens and annotated with NaCRRI experts and Makerere AI Lab.",
+      "declared_labeled_images": 21367,
+      "classes": [
+        "cbb",
+        "cbsd",
+        "cgm",
+        "cmd",
+        "healthy"
+      ],
+      "annotation_method": "Image-level labels; exact archive/class counts not yet independently validated.",
+      "license_status": "competition_rules_restricted",
+      "commercial_use": "pending_terms_review",
+      "redistribution": "pending_terms_review",
+      "duplicate_risk": "May overlap with 2019 Kaggle cassava competition and third-party mirrors; run exact and perceptual hash audit before any authorized use.",
+      "audit_status": "blocked_pending_permission",
+      "approved_for_training": false,
+      "notes": "Use requires explicit written permission for Agritalk's intended use and redistribution/access model. Do not download into this repository or train until rights are cleared.",
+      "file_structure": "Kaggle 2020 download expected as train.zip with class labels and test.zip without training labels; exact files and class counts have not been inspected because competition terms block acquisition.",
+      "class_counts": {
+        "cbb": null,
+        "cbsd": null,
+        "cgm": null,
+        "cmd": null,
+        "healthy": null
+      },
+      "training_use": "pending_terms_review"
+    },
+    {
+      "dataset_id": "makerere-university-maize-image-dataset",
+      "version": "harvard-dataverse-doi-10.7910-DVN-LPGHKK",
+      "publisher": "Makerere University / National Crops Resources Research Institute; hosted by Harvard Dataverse",
+      "original_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LPGHKK",
+      "country": "Uganda",
+      "collection_context": "Maize imagery collected across Ugandan districts; capture metadata reportedly includes variety, plant age, district/subcounty, and capture datetime.",
+      "declared_labeled_images": null,
+      "classes": [
+        "healthy",
+        "maize_leaf_blight",
+        "maize_streak_virus"
+      ],
+      "annotation_method": "Dataverse record describes three crop-status classes; archive-level label mapping and counts require inspection.",
+      "license_status": "cc0_1_0_reported_by_nlm_catalog",
+      "commercial_use": "permitted_by_cc0_subject_to_rights_audit",
+      "redistribution": "permitted_by_cc0_subject_to_rights_audit",
+      "duplicate_risk": "No official split verified; images may be grouped by archive/day/district. Check hashes and group splits by capture context.",
+      "audit_status": "candidate_pending_archive_validation",
+      "approved_for_training": false,
+      "notes": "License and class description are reported by the original repository catalog; direct archive contents, counts, class folders, annotations, and metadata consistency have not yet been verified. Ugandan conditions are not Nigerian validation.",
+      "declared_images": 15821,
+      "file_structure": "Harvard Dataverse record points to a downloadable archive with a datasheet; third-party metadata reports Healthy_1/2 and MLB_1/2 archives, but direct archive inventory has not been performed.",
+      "class_counts": {
+        "healthy": null,
+        "maize_leaf_blight": null,
+        "maize_streak_virus": null
+      },
+      "training_use": "pending_archive_and_license_audit"
+    }
+  ]
+}
