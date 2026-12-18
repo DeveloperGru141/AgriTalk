@@ -50,7 +50,7 @@ create unique index if not exists farms_one_primary_per_user_idx
   on public.farms (user_id) where is_primary;
 create index if not exists farm_crops_farm_id_idx on public.farm_crops (farm_id);
 
- drop trigger if exists farmer_profiles_set_updated_at on public.farmer_profiles;
+drop trigger if exists farmer_profiles_set_updated_at on public.farmer_profiles;
 create trigger farmer_profiles_set_updated_at
   before update on public.farmer_profiles
   for each row execute function public.set_updated_at();

@@ -12,7 +12,7 @@ set public = false,
     file_size_limit = excluded.file_size_limit,
     allowed_mime_types = excluded.allowed_mime_types;
 
- drop policy if exists "farmers read their private media" on storage.objects;
+drop policy if exists "farmers read their private media" on storage.objects;
 drop policy if exists "farmers upload their private media" on storage.objects;
 drop policy if exists "farmers delete their private media" on storage.objects;
 create policy "farmers read their private media"
