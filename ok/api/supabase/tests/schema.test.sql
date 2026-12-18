@@ -1,5 +1,5 @@
 begin;
-select plan(18);
+select plan(19);
 
 select has_table('public', 'farmer_profiles', 'farmer profile table is created');
 select has_table('public', 'farms', 'farms table is created');
@@ -13,6 +13,9 @@ select has_fk('public', 'farmer_profiles', 'farmer_profiles_id_fkey', 'profile b
 select has_fk('public', 'farms', 'farms_user_id_fkey', 'farm belongs to auth user');
 select has_fk('public', 'farm_crops', 'farm_crops_farm_id_fkey', 'crop belongs to a farm');
 select has_index('public', 'farms', 'farms_one_primary_per_user_idx', 'one primary farm index exists');
+select ok(not exists (
+  select 1 from pg_indexes where schemaname = 'public' and indexname = 'farm_crops_farm_id_idx'
+), 'redundant farm crop index is absent');
 
 select ok(exists(select 1 from pg_policies where schemaname = 'public' and tablename = 'farmer_profiles' and policyname = 'farmers read their profile'), 'profile owner read policy exists');
 select ok(exists(select 1 from pg_policies where schemaname = 'public' and tablename = 'farms' and policyname = 'farmers create their farms'), 'farm owner insert policy exists');
