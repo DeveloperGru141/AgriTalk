@@ -22,6 +22,10 @@ export const onboardingProfileSchema = z.object({
   crops: z.array(cropSchema).max(6).default([]),
   state: optionalText,
   lga: optionalText,
+}).strict().superRefine((profile, context) => {
+  if (new Set(profile.crops).size !== profile.crops.length) {
+    context.addIssue({ code: 'custom', path: ['crops'], message: 'Crop selections must be unique.' });
+  }
 });
 
 export type OnboardingProfileInput = z.infer<typeof onboardingProfileSchema>;

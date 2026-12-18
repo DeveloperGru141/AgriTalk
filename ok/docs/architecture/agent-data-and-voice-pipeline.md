@@ -88,7 +88,7 @@ Create a consented, speaker-held-out evaluation set with natural Pidgin, Pidgin-
 
 ### Text-to-speech
 
-Make spoken playback optional after the text answer works. ElevenLabs can be prototyped behind a `SpeechSynthesisProvider`, but its current v4 language list does not explicitly list Nigerian Pidgin. Hausa/Yoruba support is not evidence of Pidgin pronunciation or code-switch quality. Test with local listeners; retain readable text and a replay/disable control. [ElevenLabs language support](https://elevenlabs.io/docs/help-center/other/what-languages-do-you-support/)
+The prototype uses Azure Speech `en-NG-AbeoNeural` through an authenticated TypeScript adapter for both Nigerian English and Pidgin responses. The project owner has listened to and tested its Pidgin fluency and Nigerian English output. Microsoft documents it as an English (Nigeria) voice; the Pidgin quality claim is based on the owner's test, not the locale name. Keep audio playback optional and retain readable text. The adapter requires the Azure Speech key and region in server-only environment variables.
 
 ## 6. Backend module boundaries
 

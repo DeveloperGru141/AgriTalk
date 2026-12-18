@@ -32,7 +32,6 @@ describe('ProfileService', () => {
       crops: ['cassava', 'maize'],
       state: '  Oyo  ',
       lga: '  Ibadan North  ',
-      farmerId: farmerB,
     });
 
     expect(repository.lastWriteFarmerId).toBe(farmerA);
@@ -53,6 +52,15 @@ describe('ProfileService', () => {
     await expect(service.saveOnboarding(farmerA, {
       preferredLanguage: 'yoruba',
       crops: ['cassava'],
+    })).rejects.toThrow();
+    expect(repository.records.size).toBe(0);
+  });
+
+  it('rejects duplicate crop selections before persistence', async () => {
+    const repository = new MemoryProfileRepository();
+    const service = new ProfileService(repository);
+    await expect(service.saveOnboarding(farmerA, {
+      preferredLanguage: 'english', crops: ['maize', 'maize'],
     })).rejects.toThrow();
     expect(repository.records.size).toBe(0);
   });

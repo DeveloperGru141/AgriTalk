@@ -15,7 +15,14 @@ const environmentSchema = z.object({
   SUPABASE_URL: optionalUrl,
   SUPABASE_ANON_KEY: optionalValue,
   GROQ_API_KEY: optionalValue,
-  ELEVENLABS_API_KEY: optionalValue,
+  GROQ_AGENT_MODEL: optionalValue,
+  GROQ_STT_MODEL: optionalValue,
+  GROQ_VISION_MODEL: optionalValue,
+  AZURE_SPEECH_KEY: optionalValue,
+  AZURE_SPEECH_REGION: z.preprocess(
+    (value) => (typeof value === 'string' && value.trim() === '' ? undefined : value),
+    z.string().regex(/^[a-z0-9-]+$/).optional(),
+  ),
 });
 
 export type ServerEnvironment = z.infer<typeof environmentSchema>;

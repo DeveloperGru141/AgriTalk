@@ -89,12 +89,18 @@ describe('profile HTTP handlers', () => {
     expect(await write.json()).toEqual({ error: { code: 'profile_write_failed' } });
   });
 
-  it('saves with the session identity and returns a 201 response', async () => {
+  it('rejects caller supplied identity and only uses the session identity', async () => {
     const { handlers, repository } = makeHandlers();
     const response = await handlers.saveOnboarding(new Request('https://api.test/onboarding', {
       method: 'POST', body: JSON.stringify({ preferredLanguage: 'pidgin', crops: ['pepper'], farmerId: '00000000-0000-4000-8000-000000000000' }),
     }));
-    expect(response.status).toBe(201);
+    expect(response.status).toBe(400);
+    expect(repository.record).toBeNull();
+
+    const valid = await handlers.saveOnboarding(new Request('https://api.test/onboarding', {
+      method: 'POST', body: JSON.stringify({ preferredLanguage: 'pidgin', crops: ['pepper'] }),
+    }));
+    expect(valid.status).toBe(201);
     expect(repository.record?.crops).toEqual(['pepper']);
   });
 });

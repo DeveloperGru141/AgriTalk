@@ -23,7 +23,7 @@ The MVP demonstrates one complete workflow: farmer report → image/voice eviden
 - Separate Node.js + TypeScript backend/agent harness deployed to Vercel.
 - Supabase Auth, PostgreSQL, Storage and pgvector.
 - Groq as the primary LLM inference candidate, subject to free-tier/model validation.
-- ElevenLabs as the initial TTS prototyping provider using the available free credits; check current plan terms and attribution before public use.
+- Azure Speech `en-NG-AbeoNeural` as the prototype TTS voice for Nigerian English and Pidgin, based on the project owner's listening test; configure the Azure Speech key and region server-side.
 - STT candidate selection based on Nigerian Pidgin and code-switching tests (benchmark Dynamic ASR and Whisper; do not assume either is validated).
 - Vision limited to explicitly tested crop-condition classes.
 - Nigerian Pidgin first, with natural Pidgin-English code-switching and English fallback.

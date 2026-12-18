@@ -41,6 +41,12 @@ Agritalk evolves from an autonomous crop-investigation agent into an autonomous 
 - A saved case can accept a new observation and be reassessed.
 - The demo can show tool activity, policy validation and test evidence without exposing hidden reasoning or secrets.
 
+### Current implementation checkpoint (2026-12-18)
+
+The backend foundation now includes authenticated onboarding/profile routes, a bounded Groq evidence-retrieval agent route with profile-backed crop/language/region and a database quota, atomic persisted case turns with RLS-protected reassessment history, Azure `en-NG-AbeoNeural` synthesis for the tested prototype Nigerian English and Pidgin styles, and an RLS-protected reviewed-source registry with lexical search. The linked Supabase project has these migrations applied. Unit tests, TypeScript typecheck and the production build pass.
+
+Phase 1 is not complete. The knowledge registry has no approved source records; farmer-approved follow-up reminders, a case read/list API, audio transcription, image upload/inference, structured observability, consented field evaluation, and hosted Supabase Auth/Storage integration tests remain open. The next work stays inside Phase 1: build reviewed source ingestion and the follow-up workflow. Do not start Phase 2 farm-operations features until farmers validate the investigation workflow and the Phase 1 exit evidence is demonstrated.
+
 ## Phase 2 — Farm operations assistant
 
 **Entry condition:** The crop-investigation workflow has been tested with farmers, the team understands recurring needs and the data model is trustworthy.

@@ -13,7 +13,11 @@ describe('server environment configuration', () => {
       SUPABASE_URL: undefined,
       SUPABASE_ANON_KEY: undefined,
       GROQ_API_KEY: undefined,
-      ELEVENLABS_API_KEY: undefined,
+      GROQ_AGENT_MODEL: undefined,
+      GROQ_STT_MODEL: undefined,
+      GROQ_VISION_MODEL: undefined,
+      AZURE_SPEECH_KEY: undefined,
+      AZURE_SPEECH_REGION: undefined,
     });
   });
 
@@ -38,5 +42,14 @@ describe('server environment configuration', () => {
     expect(() => requireServerValue('SUPABASE_URL', configured)).toThrow(
       'Required server configuration is missing: SUPABASE_URL',
     );
+  });
+
+  it('keeps provider model and voice settings as optional server-only values', () => {
+    const configured = parseServerEnvironment({
+      GROQ_AGENT_MODEL: 'openai/gpt-oss-120b',
+      AZURE_SPEECH_REGION: 'northeurope',
+    });
+    expect(configured.GROQ_AGENT_MODEL).toBe('openai/gpt-oss-120b');
+    expect(configured.AZURE_SPEECH_REGION).toBe('northeurope');
   });
 });
