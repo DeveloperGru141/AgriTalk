@@ -17,7 +17,7 @@ The runtime does not load or expose a service-role key. For a future vision adap
 
 ## Supabase migrations and integration checks
 
-Migrations are in `supabase/migrations/`. They provision owner-scoped `farmer_profiles`, `farms`, `farm_crops`, and a private `farmer-media` bucket with per-user object path policies. SQL is a draft until applied and exercised against Supabase; this repository has not run a database migration test.
+Migrations are in `supabase/migrations/`. They provision owner-scoped `farmer_profiles`, `farms`, `farm_crops`, and a private `farmer-media` bucket with per-user object path policies. These migrations have been applied to the linked Supabase project through the Supabase MCP. The live table definitions, foreign keys, indexes, RLS policy definitions, storage bucket settings, and migration history were inspected after application. Authenticated cross-user integration tests and the pgTAP test file have not yet been executed.
 
 Local Supabase CLI requires Docker. From `api/`, after installing the official Supabase CLI and starting Docker:
 
@@ -27,7 +27,7 @@ npx supabase db reset
 npx supabase test db
 ```
 
-`db reset` recreates the local development database from migrations and seeds; do not point it at a production database. `supabase test db` runs the pgTAP schema, foreign key, RLS, index, and Storage policy checks under `supabase/tests/` after migrations have executed.
+`db reset` recreates the local development database from migrations and seeds; do not point it at a production database. `supabase test db` runs the pgTAP schema, foreign key, RLS, index, and Storage policy checks under `supabase/tests/` after migrations have executed. The live project was not reset. Run the separate hosted integration suite with disposable test credentials to verify actual farmer isolation and Storage requests.
 
 For hosted integration tests, create a dedicated disposable Supabase project, apply migrations, and copy `.env.integration.example` to an ignored local file or export its variables. The required names are exactly `AGRITALK_SUPABASE_INTEGRATION=1`, `SUPABASE_TEST_URL`, `SUPABASE_TEST_ANON_KEY`, and `SUPABASE_TEST_SERVICE_ROLE_KEY`. The service-role key is test-only, grants admin access, and must never be a production credential. Tests create and delete temporary users and storage objects.
 
