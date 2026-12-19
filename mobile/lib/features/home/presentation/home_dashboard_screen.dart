@@ -82,7 +82,7 @@ class HomeDashboardScreen extends ConsumerWidget {
                             height: 1.5,
                             color: AgriTalkTokens.textSoft)),
                     const SizedBox(height: 22),
-                    const _DemoPill(),
+                    _DemoPill(isDemo: profile.isDemo),
                     const SizedBox(height: 28),
                     Row(children: [
                       Text('YOUR CROPS',
@@ -191,7 +191,8 @@ class _HeroLamp extends StatelessWidget {
 }
 
 class _DemoPill extends StatelessWidget {
-  const _DemoPill();
+  const _DemoPill({required this.isDemo});
+  final bool isDemo;
   @override
   Widget build(BuildContext context) => Align(
       alignment: Alignment.centerLeft,
@@ -199,10 +200,13 @@ class _DemoPill extends StatelessWidget {
         decoration: BoxDecoration(
             color: AgriTalkTokens.surfaceWarm,
             borderRadius: BorderRadius.circular(999)),
-        child: const Padding(
-            padding: EdgeInsets.symmetric(horizontal: 13, vertical: 8),
-            child: Text('DEMO PROFILE • SAVED ON THIS DEVICE',
-                style: TextStyle(
+        child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 8),
+            child: Text(
+                isDemo
+                    ? 'DEMO PROFILE • SAVED ON THIS DEVICE'
+                    : 'SIGNED-IN FARMER ACCOUNT',
+                style: const TextStyle(
                     color: AgriTalkTokens.warmText,
                     fontSize: 11,
                     fontWeight: FontWeight.w700,

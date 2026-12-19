@@ -6,6 +6,12 @@ class AppConfig {
   static const _configuredApiBaseUrl = String.fromEnvironment(
     'AGRITALK_API_BASE_URL',
   );
+  static const supabaseUrl = String.fromEnvironment('AGRITALK_SUPABASE_URL');
+  static const supabaseAnonKey =
+      String.fromEnvironment('AGRITALK_SUPABASE_ANON_KEY');
+
+  static bool get hasSupabaseConfig =>
+      supabaseUrl.trim().isNotEmpty && supabaseAnonKey.trim().isNotEmpty;
 
   static String get apiBaseUrl {
     final configured = _configuredApiBaseUrl.trim();

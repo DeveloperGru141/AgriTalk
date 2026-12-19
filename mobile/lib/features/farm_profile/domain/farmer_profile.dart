@@ -33,6 +33,32 @@ class FarmerProfile {
         'isDemo': isDemo,
       };
 
+  Map<String, Object?> toApiJson() => {
+        'preferredLanguage': language.name,
+        'crops': crops.map((crop) => crop.name).toList(),
+        if (state != null) 'state': state,
+        if (lga != null) 'lga': lga,
+      };
+
+  static FarmerProfile fromApiJson(Map<String, Object?> json) {
+    final languageName = json['preferredLanguage'];
+    final language = PreferredLanguage.values.firstWhere(
+      (value) => value.name == languageName,
+      orElse: () => PreferredLanguage.pidgin,
+    );
+    final cropNames = json['crops'];
+    final crops = cropNames is List
+        ? cropNames.whereType<String>().map(Crop.fromName).nonNulls.toList()
+        : <Crop>[];
+    return FarmerProfile(
+      language: language,
+      crops: crops,
+      state: json['state'] is String ? json['state'] as String : null,
+      lga: json['lga'] is String ? json['lga'] as String : null,
+      isDemo: json['demo'] != false,
+    );
+  }
+
   static FarmerProfile fromJson(Map<String, Object?> json) {
     final languageName = json['language'];
     final language = PreferredLanguage.values.firstWhere(
@@ -49,7 +75,7 @@ class FarmerProfile {
       crops: crops,
       state: json['state'] is String ? json['state'] as String : null,
       lga: json['lga'] is String ? json['lga'] as String : null,
-      isDemo: true,
+      isDemo: json['isDemo'] != false,
     );
   }
 }

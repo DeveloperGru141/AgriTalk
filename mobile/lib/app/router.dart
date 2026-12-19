@@ -8,6 +8,8 @@ import '../features/home/presentation/home_screen.dart';
 import '../features/conversation/presentation/demo_conversation_screen.dart';
 import '../core/crops/crop.dart';
 import '../features/onboarding/presentation/onboarding_screens.dart';
+import '../features/authentication/presentation/auth_screen.dart';
+import '../features/authentication/presentation/account_onboarding_screen.dart';
 
 final appRouterProvider = Provider<GoRouter>((ref) {
   final router = GoRouter(
@@ -17,6 +19,16 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         path: '/',
         name: 'welcome',
         builder: (context, state) => const WelcomeScreen(),
+      ),
+      GoRoute(
+        path: '/auth',
+        name: 'auth',
+        builder: (context, state) => const AuthScreen(),
+      ),
+      GoRoute(
+        path: '/account/onboarding',
+        name: 'account-onboarding',
+        builder: (context, state) => const AccountOnboardingScreen(),
       ),
       GoRoute(
         path: '/onboarding/demo',

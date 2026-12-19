@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'home_providers.dart';
+import '../../../core/auth/auth_providers.dart';
 import '../../farm_profile/presentation/farmer_profile_provider.dart';
 
 class WelcomeScreen extends ConsumerWidget {
@@ -76,6 +77,14 @@ class WelcomeScreen extends ConsumerWidget {
                     label: 'Get clear steps with honest uncertainty',
                   ),
                   const SizedBox(height: 32),
+                  if (ref.read(supabaseClientProvider) != null) ...[
+                    OutlinedButton.icon(
+                      onPressed: () => context.go('/auth'),
+                      icon: const Icon(Icons.lock_outline_rounded),
+                      label: const Text('Sign in or create farmer account'),
+                    ),
+                    const SizedBox(height: 12),
+                  ],
                   _ConnectionStatus(
                     status: health,
                     onRetry: () => ref.invalidate(apiHealthProvider),

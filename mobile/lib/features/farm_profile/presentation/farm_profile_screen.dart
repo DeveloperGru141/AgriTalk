@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../domain/farmer_profile.dart';
+import '../../../core/auth/auth_providers.dart';
 import 'farmer_profile_provider.dart';
 
 class FarmProfileScreen extends ConsumerWidget {
@@ -84,7 +85,7 @@ class _FarmProfileContent extends ConsumerWidget {
             child: ListView(
               padding: const EdgeInsets.all(24),
               children: [
-                const _DemoBadge(),
+                _ProfileBadge(isDemo: profile.isDemo),
                 const SizedBox(height: 20),
                 Card(
                   child: Padding(
@@ -122,17 +123,25 @@ class _FarmProfileContent extends ConsumerWidget {
                   ),
                 ),
                 const SizedBox(height: 16),
-                FilledButton(
-                  onPressed: () => context.go(
-                    '/onboarding/language',
-                    extra: profile,
+                if (profile.isDemo) ...[
+                  FilledButton(
+                    onPressed: () =>
+                        context.go('/onboarding/language', extra: profile),
+                    child: const Text('Edit demo profile'),
                   ),
-                  child: const Text('Edit demo profile'),
-                ),
-                TextButton(
-                  onPressed: () => _clearProfile(context, ref),
-                  child: const Text('Clear demo profile from this device'),
-                ),
+                  TextButton(
+                      onPressed: () => _clearProfile(context, ref),
+                      child: const Text('Clear demo profile from this device')),
+                ] else
+                  FilledButton.icon(
+                    onPressed: () async {
+                      await ref.read(supabaseClientProvider)?.auth.signOut();
+                      await ref.read(farmerProfileProvider.notifier).clear();
+                      if (context.mounted) context.go('/');
+                    },
+                    icon: const Icon(Icons.logout_rounded),
+                    label: const Text('Sign out'),
+                  ),
               ],
             ),
           ),
@@ -142,8 +151,9 @@ class _FarmProfileContent extends ConsumerWidget {
   }
 }
 
-class _DemoBadge extends StatelessWidget {
-  const _DemoBadge();
+class _ProfileBadge extends StatelessWidget {
+  const _ProfileBadge({required this.isDemo});
+  final bool isDemo;
 
   @override
   Widget build(BuildContext context) => DecoratedBox(
@@ -151,11 +161,13 @@ class _DemoBadge extends StatelessWidget {
           color: const Color(0xFF35291F),
           borderRadius: BorderRadius.circular(24),
         ),
-        child: const Padding(
-          padding: EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
           child: Text(
-            'DEMO PROFILE • SAVED ON THIS DEVICE',
-            style: TextStyle(
+            isDemo
+                ? 'DEMO PROFILE • SAVED ON THIS DEVICE'
+                : 'SIGNED-IN FARMER ACCOUNT',
+            style: const TextStyle(
               color: Color(0xFFE4B98E),
               fontWeight: FontWeight.w700,
               letterSpacing: 0.4,
