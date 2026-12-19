@@ -1,0 +1,19 @@
+{
+  "architecture": "MobileNetV3-Small transfer learning",
+  "artifact_sha256": "058498a34d7562cad4927925cc3717382d6c714e55480ba4cc907a584396b4a3",
+  "crop": "pepper",
+  "dataset_archive_sha256": "59e954eef10c388add5a1ecb5b8739342a2fdc0d0016c19588c147b7c30be534",
+  "dataset_id": "Project-AgML/pepper_disease_pest_classification",
+  "dataset_version": "a93e9c80166a8e78039f41e826b519618d1239c8",
+  "evaluation_metrics": {
+    "accuracy": 0.7578947368421053,
+    "loss": 0.6438895087493094,
+    "macro_f1": 0.7517787784970448
+  },
+  "model_id": "agritalk-pepper-mobilenet-v3-small",
+  "preprocessing_version": "imagenet-mobilenet-v3-small-v1",
+  "schema_version": "1",
+  "seed": 42,
+  "split_manifest_sha256": "c72e0892ccf2fcce2a7d4ce7180d998b2d894d2b0a055effce81f51cb279b1b0",
+  "version": "0.1.0"
+}

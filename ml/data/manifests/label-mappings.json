@@ -1,0 +1,254 @@
+{
+  "schema_version": "1",
+  "policy": "Labels are source-scoped. Do not merge disease names across sources or crops without agronomist review and publisher-defined equivalence.",
+  "datasets": {
+    "ghana-ccmt-crop-pest-disease-raw": {
+      "source_doi": "10.17632/bwh3zbpkpv.1",
+      "cross_source_mapping": null,
+      "crops": {
+        "cassava": [
+          {
+            "source_label": "bacterial blight",
+            "class_id": "ccmt.cassava.bacterial_blight"
+          },
+          {
+            "source_label": "brown spot",
+            "class_id": "ccmt.cassava.brown_spot"
+          },
+          {
+            "source_label": "green mite",
+            "class_id": "ccmt.cassava.green_mite"
+          },
+          {
+            "source_label": "healthy",
+            "class_id": "ccmt.cassava.healthy"
+          },
+          {
+            "source_label": "mosaic",
+            "class_id": "ccmt.cassava.mosaic"
+          }
+        ],
+        "maize": [
+          {
+            "source_label": "fall armyworm",
+            "class_id": "ccmt.maize.fall_armyworm"
+          },
+          {
+            "source_label": "grasshopper",
+            "class_id": "ccmt.maize.grasshopper"
+          },
+          {
+            "source_label": "healthy",
+            "class_id": "ccmt.maize.healthy"
+          },
+          {
+            "source_label": "leaf beetle",
+            "class_id": "ccmt.maize.leaf_beetle"
+          },
+          {
+            "source_label": "leaf blight",
+            "class_id": "ccmt.maize.leaf_blight"
+          },
+          {
+            "source_label": "leaf spot",
+            "class_id": "ccmt.maize.leaf_spot"
+          },
+          {
+            "source_label": "streak virus",
+            "class_id": "ccmt.maize.streak_virus"
+          }
+        ],
+        "tomato": [
+          {
+            "source_label": "healthy",
+            "class_id": "ccmt.tomato.healthy"
+          },
+          {
+            "source_label": "leaf blight",
+            "class_id": "ccmt.tomato.leaf_blight"
+          },
+          {
+            "source_label": "leaf curl",
+            "class_id": "ccmt.tomato.leaf_curl"
+          },
+          {
+            "source_label": "septoria leaf spot",
+            "class_id": "ccmt.tomato.septoria_leaf_spot"
+          },
+          {
+            "source_label": "verticulium wilt",
+            "class_id": "ccmt.tomato.verticillium_wilt"
+          }
+        ],
+        "cashew": [
+          {
+            "source_label": "anthracnose",
+            "class_id": "ccmt.cashew.anthracnose"
+          },
+          {
+            "source_label": "gummosis",
+            "class_id": "ccmt.cashew.gummosis"
+          },
+          {
+            "source_label": "healthy",
+            "class_id": "ccmt.cashew.healthy"
+          },
+          {
+            "source_label": "leaf miner",
+            "class_id": "ccmt.cashew.leaf_miner"
+          },
+          {
+            "source_label": "red rust",
+            "class_id": "ccmt.cashew.red_rust"
+          }
+        ]
+      }
+    },
+    "makerere-university-cassava-image-dataset": {
+      "source_doi": "10.7910/DVN/T4RB0B",
+      "cross_source_mapping": null,
+      "crops": {
+        "cassava": [
+          {
+            "source_label": "Healthy",
+            "class_id": "makerere.cassava.healthy"
+          },
+          {
+            "source_label": "Cassava Brown Streak Disease (CBSD)",
+            "class_id": "makerere.cassava.cbsd"
+          },
+          {
+            "source_label": "Cassava Mosaic Disease (CMD)",
+            "class_id": "makerere.cassava.cmd"
+          }
+        ]
+      }
+    },
+    "makerere-university-maize-image-dataset": {
+      "source_doi": "10.7910/DVN/LPGHKK",
+      "cross_source_mapping": null,
+      "crops": {
+        "maize": [
+          {
+            "source_label": "Healthy",
+            "class_id": "makerere.maize.healthy"
+          },
+          {
+            "source_label": "Maize Streak Virus (MSV)",
+            "class_id": "makerere.maize.msv"
+          },
+          {
+            "source_label": "Maize Leaf Blight (MLB)",
+            "class_id": "makerere.maize.mlb"
+          }
+        ]
+      }
+    },
+    "plantvillage-original-github": {
+      "source_url": "https://github.com/spMohanty/PlantVillage-Dataset",
+      "cross_source_mapping": null,
+      "crops": {
+        "maize": [
+          {
+            "source_label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+            "class_id": "plantvillage.maize.gray_leaf_spot"
+          },
+          {
+            "source_label": "Corn_(maize)___Common_rust_",
+            "class_id": "plantvillage.maize.common_rust"
+          },
+          {
+            "source_label": "Corn_(maize)___Northern_Leaf_Blight",
+            "class_id": "plantvillage.maize.northern_leaf_blight"
+          },
+          {
+            "source_label": "Corn_(maize)___healthy",
+            "class_id": "plantvillage.maize.healthy"
+          }
+        ],
+        "tomato": [
+          {
+            "source_label": "Tomato___Bacterial_spot",
+            "class_id": "plantvillage.tomato.bacterial_spot"
+          },
+          {
+            "source_label": "Tomato___Early_blight",
+            "class_id": "plantvillage.tomato.early_blight"
+          },
+          {
+            "source_label": "Tomato___Late_blight",
+            "class_id": "plantvillage.tomato.late_blight"
+          },
+          {
+            "source_label": "Tomato___Leaf_Mold",
+            "class_id": "plantvillage.tomato.leaf_mold"
+          },
+          {
+            "source_label": "Tomato___Septoria_leaf_spot",
+            "class_id": "plantvillage.tomato.septoria_leaf_spot"
+          },
+          {
+            "source_label": "Tomato___Spider_mites Two-spotted_spider_mite",
+            "class_id": "plantvillage.tomato.spider_mites"
+          },
+          {
+            "source_label": "Tomato___Target_Spot",
+            "class_id": "plantvillage.tomato.target_spot"
+          },
+          {
+            "source_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+            "class_id": "plantvillage.tomato.yellow_leaf_curl_virus"
+          },
+          {
+            "source_label": "Tomato___Tomato_mosaic_virus",
+            "class_id": "plantvillage.tomato.tomato_mosaic_virus"
+          },
+          {
+            "source_label": "Tomato___healthy",
+            "class_id": "plantvillage.tomato.healthy"
+          }
+        ],
+        "pepper": [
+          {
+            "source_label": "Pepper,_bell___Bacterial_spot",
+            "class_id": "plantvillage.pepper.bacterial_spot"
+          },
+          {
+            "source_label": "Pepper,_bell___healthy",
+            "class_id": "plantvillage.pepper.healthy"
+          }
+        ]
+      }
+    },
+    "hf-project-agml-pepper-disease-pest": {
+      "source_url": "https://huggingface.co/datasets/Project-AgML/pepper_disease_pest_classification/tree/a93e9c80166a8e78039f41e826b519618d1239c8",
+      "source_doi": "10.17632/tg3z7xxkdb.1",
+      "cross_source_mapping": null,
+      "crops": {
+        "pepper": [
+          {
+            "source_label": "Alternaria_Boltch",
+            "class_id": "pepper_project_agml.alternaria_blotch",
+            "mapping_note": "Internal spelling normalized from publisher label; source label preserved."
+          },
+          {
+            "source_label": "Brown_Spot",
+            "class_id": "pepper_project_agml.brown_spot"
+          },
+          {
+            "source_label": "Grey_spot",
+            "class_id": "pepper_project_agml.grey_spot"
+          },
+          {
+            "source_label": "Mosaic",
+            "class_id": "pepper_project_agml.mosaic"
+          },
+          {
+            "source_label": "Rust",
+            "class_id": "pepper_project_agml.rust"
+          }
+        ]
+      }
+    }
+  }
+}

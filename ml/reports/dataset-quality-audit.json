@@ -1,0 +1,181 @@
+{
+  "schema_version": "1",
+  "generated_at": "2026-12-18T20:06:44.873914+00:00",
+  "purpose": "Dataset source and file-quality audit; source-declared counts are kept distinct from locally verified counts.",
+  "training_approved": false,
+  "datasets": [
+    {
+      "dataset_id": "ghana-ccmt-crop-pest-disease-raw",
+      "canonical_source": "https://data.mendeley.com/datasets/bwh3zbpkpv/1",
+      "canonical_version": "10.17632/bwh3zbpkpv.1 (version 1; published 2023-04-26)",
+      "license": "CC BY 4.0 on the original Mendeley record",
+      "publisher_declared_raw_count": 24881,
+      "publisher_declared_crop_counts": {
+        "cashew": 6549,
+        "cassava": 7508,
+        "maize": 5389,
+        "tomato": 5435
+      },
+      "publisher_declared_classes": 22,
+      "augmented_count": 102976,
+      "augmented_data_used": false,
+      "mirror": {
+        "dataset_id": "Project-AgML/crop_pest_disease_classification",
+        "declared_raw_rows": 25170,
+        "raw_parquet_shards": 3,
+        "listed_total_bytes": 1334791048,
+        "immutable_revision_recorded": true,
+        "pinned_revision": "362ddaeb3704c7edbaec23421b484b50a4d085d6",
+        "files": [
+          {
+            "path": "raw/train-00000-of-00003.parquet",
+            "repository_page_size_mb": 492
+          },
+          {
+            "path": "raw/train-00001-of-00003.parquet",
+            "repository_page_size_mb": 410
+          },
+          {
+            "path": "raw/train-00002-of-00003.parquet",
+            "repository_page_size_mb": 433
+          }
+        ]
+      },
+      "mirror_row_delta_vs_publisher": 289,
+      "locally_downloaded_raw_shards": 0,
+      "image_integrity_validation": "not run; no complete Parquet shard acquired",
+      "exact_duplicate_validation": "not run",
+      "near_duplicate_validation": "not run",
+      "label_validation": "mapping files and unit tests exist; raw records not processed",
+      "split_manifest": "not generated",
+      "status": "blocked_pending_count_reconciliation_and_source_archive_validation",
+      "publisher_declared_augmented_count": 102976,
+      "mirror_declared_augmented_count": 105252,
+      "augmented_count_delta_vs_publisher": 2276,
+      "mirror_raw_global_class_counts": {
+        "anthracnose": 1729,
+        "bacterial blight": 2614,
+        "brown spot": 1481,
+        "fall armyworm": 285,
+        "grasshoper": 673,
+        "green mite": 1015,
+        "gumosis": 392,
+        "healthy": 3235,
+        "leaf beetle": 938,
+        "leaf blight": 2292,
+        "leaf curl": 514,
+        "leaf miner": 1378,
+        "leaf spot": 1249,
+        "mosaic": 1205,
+        "red rust": 1682,
+        "septoria leaf spot": 2743,
+        "streak virus": 972,
+        "verticulium wilt": 773
+      }
+    },
+    {
+      "dataset_id": "makerere-university-cassava-image-dataset",
+      "canonical_source": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/T4RB0B",
+      "version": "Dataverse version 1; released 2022-10-05",
+      "record_license": "CC0 1.0 from Harvard Dataverse API",
+      "datasheet_license": "CC BY, version unspecified; conflicts with Dataverse record",
+      "publisher_declared_count": 15000,
+      "publisher_declared_class_counts": {
+        "healthy": 5000,
+        "cassava_brown_streak_disease": 5000,
+        "cassava_mosaic_disease": 5000
+      },
+      "publisher_split": "none specified",
+      "source_files": 10,
+      "verified_downloads": [
+        {
+          "file": "Cassava_Image_datasheet.pdf",
+          "size_bytes": 15211891,
+          "md5": "c9a51650eead45124817446144433bac",
+          "sha256": "71887ba1bc36094d6542fa680450d99ed15873d8fadf53730aac4db9e7811a7d"
+        }
+      ],
+      "archive_files_downloaded": 0,
+      "partial_archive_bytes": {
+        "cbsd-2.rar": 17825792,
+        "cbsd-1.rar": 17825792
+      },
+      "image_integrity_validation": "not run; no complete archive acquired",
+      "status": "blocked_pending_license_clarification_and_archive_validation"
+    },
+    {
+      "dataset_id": "makerere-university-maize-image-dataset",
+      "canonical_source": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LPGHKK",
+      "version": "Dataverse version 2; released 2022-10-05",
+      "record_license": "CC0 1.0 from Harvard Dataverse API",
+      "datasheet_license": "CC BY, version unspecified; conflicts with Dataverse record",
+      "publisher_declared_count": 15821,
+      "publisher_declared_class_counts": {
+        "healthy": 5326,
+        "maize_leaf_blight": 5279,
+        "maize_streak_virus": 5216
+      },
+      "publisher_split": "none specified",
+      "source_files": 7,
+      "verified_downloads": [
+        {
+          "file": "Maize_UG_Image_datasheet.pdf",
+          "size_bytes": 980490,
+          "md5": "98d02ec56f20c5aff514b748f4b34381",
+          "sha256": "11fa114a3eb901d812302494d4f30973f6dbdeca22c927816508beba5f684ce9"
+        }
+      ],
+      "archive_files_downloaded": 0,
+      "partial_archive_bytes": {},
+      "image_integrity_validation": "not run; no complete archive acquired",
+      "status": "blocked_pending_license_clarification_and_archive_validation"
+    },
+    {
+      "dataset_id": "plantvillage-original-github",
+      "canonical_source": "https://github.com/spMohanty/PlantVillage-Dataset",
+      "source_revision": "master observed 2026-12-18; commit SHA not pinned",
+      "license": "CC BY-SA 3.0 stated in README_HF; original release says trained algorithms use same license",
+      "repository_readme_count": 54306,
+      "readme_hf_color_train": 43596,
+      "readme_hf_color_test": 10709,
+      "readme_hf_color_total": 54305,
+      "count_delta": 1,
+      "classes": 38,
+      "configurations": [
+        "raw/color",
+        "raw/grayscale",
+        "raw/segmented"
+      ],
+      "grouping_metadata": "leaf_grouping; README_HF states split uses leaf_id grouping",
+      "locally_downloaded_files": 0,
+      "status": "hold_pending_pinned_revision_count_reconciliation_and_sharealike_product_review",
+      "original_release_paper_count_2015": 54309,
+      "count_delta_paper_vs_github_readme": 3,
+      "count_delta_github_readme_vs_hf_color_split": 1,
+      "collection_context": "Original paper says images were collected at US experimental research stations; multiple views were taken per leaf, with 4-7 images typical.",
+      "license_evidence": "CC BY-SA 3.0 in repository README_HF; original paper explicitly says algorithms trained on the data follow the same license."
+    }
+  ],
+  "global_quality_checks": {
+    "corrupt_image_scan": "not run on source images",
+    "exact_duplicate_scan": "not run on source images",
+    "near_duplicate_scan": "not run on source images",
+    "label_conflict_scan": "not run on source images",
+    "leakage_resistant_split": "not generated",
+    "nigerian_farm_validation": "separate workflow only; no images ingested"
+  },
+  "blockers": [
+    "Source transfers through this environment repeatedly timed out or progressed at only tens of megabytes over roughly two hours. No image dataset shard or archive completed; acquisition scripts now preserve and resume partial downloads.",
+    "Ghana raw mirror has 289 more rows than the publisher count and the original publisher archive is not currently downloadable through the unauthenticated public route.",
+    "Makerere Dataverse CC0 record conflicts with CC BY wording in each downloaded publisher datasheet.",
+    "PlantVillage count sources report 54,309 in the original release paper, 54,306 in the current GitHub README, and 54,305 in its HF color split; pin a commit and reconcile. CC BY-SA 3.0 model share-alike terms require product review."
+  ],
+  "nigerian_validation_workflow": {
+    "implemented_module": "ml/src/agritalk_ml/data/validation/nigerian_field.py",
+    "unit_tested": true,
+    "requires_documented_consent_verified_labels_validation_only_rights_external_test_split_and_unique_images": true,
+    "rejects_training_image_or_group_overlap": true,
+    "raw_nigerian_images_present": false,
+    "production_claim_permitted": false
+  }
+}

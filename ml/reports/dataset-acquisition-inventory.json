@@ -1,0 +1,181 @@
+{
+  "schema_version": "1",
+  "retrieved_at": "2026-12-18T20:04:12.291046+00:00",
+  "source": "Harvard Dataverse public API",
+  "datasets": {
+    "makerere-cassava": {
+      "persistent_id": "doi:10.7910/DVN/T4RB0B",
+      "dataset_id": 6022618,
+      "version": 1,
+      "release_time": "2022-10-05T09:49:49Z",
+      "license": {
+        "name": "CC0 1.0",
+        "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+        "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+        "rightsIdentifier": "CC0-1.0",
+        "rightsIdentifierScheme": "SPDX",
+        "schemeUri": "https://spdx.org/licenses/",
+        "languageCode": "en"
+      },
+      "files": [
+        {
+          "file_id": 6420464,
+          "filename": "Cassava_Image_datasheet.pdf",
+          "size_bytes": 15211891,
+          "md5": "c9a51650eead45124817446144433bac",
+          "content_type": "application/pdf",
+          "downloaded": true,
+          "sha256": "71887ba1bc36094d6542fa680450d99ed15873d8fadf53730aac4db9e7811a7d",
+          "local_path": "data/raw/makerere-cassava/source/Cassava_Image_datasheet.pdf"
+        },
+        {
+          "file_id": 6419127,
+          "filename": "cbsd-1.rar",
+          "size_bytes": 2599948429,
+          "md5": "42ae93f43376989224c7d325819b0f43",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        },
+        {
+          "file_id": 6419132,
+          "filename": "cbsd-2.rar",
+          "size_bytes": 1500638257,
+          "md5": "5107784cd6734c0934482a942829b00b",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        },
+        {
+          "file_id": 6419150,
+          "filename": "cmd_001.rar",
+          "size_bytes": 2475404196,
+          "md5": "a243081fa94705e9b12314ddf0e5e34f",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        },
+        {
+          "file_id": 6419152,
+          "filename": "cmd_002.rar",
+          "size_bytes": 2518837343,
+          "md5": "073e34b2d75d9f8a610051eaf6208714",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        },
+        {
+          "file_id": 6419151,
+          "filename": "cmd_003.rar",
+          "size_bytes": 2480650408,
+          "md5": "4518b65c8ea8fee1389cdafd2758b0e7",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        },
+        {
+          "file_id": 6420454,
+          "filename": "cmd_004.rar",
+          "size_bytes": 2244073319,
+          "md5": "b9c734e884da55dc7a22e7227c9c0c45",
+          "content_type": "application/vnd.rar",
+          "downloaded": false
+        },
+        {
+          "file_id": 6420455,
+          "filename": "cmd_005.rar",
+          "size_bytes": 933498472,
+          "md5": "ad483552c2b7412a16679e5bf574e9bf",
+          "content_type": "application/vnd.rar",
+          "downloaded": false
+        },
+        {
+          "file_id": 6419125,
+          "filename": "healthy_001.rar",
+          "size_bytes": 624762384,
+          "md5": "4d7ba4ff37bbd04c94f9ced01d3b93d2",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        },
+        {
+          "file_id": 6419126,
+          "filename": "healthy_002.rar",
+          "size_bytes": 1752559441,
+          "md5": "56a3f0c508c05f783602771a86c24786",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        }
+      ]
+    },
+    "makerere-maize": {
+      "persistent_id": "doi:10.7910/DVN/LPGHKK",
+      "dataset_id": 6022617,
+      "version": 2,
+      "release_time": "2022-10-05T09:50:57Z",
+      "license": {
+        "name": "CC0 1.0",
+        "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+        "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+        "rightsIdentifier": "CC0-1.0",
+        "rightsIdentifierScheme": "SPDX",
+        "schemeUri": "https://spdx.org/licenses/",
+        "languageCode": "en"
+      },
+      "files": [
+        {
+          "file_id": 6045938,
+          "filename": "Healthy_1.rar",
+          "size_bytes": 2327480189,
+          "md5": "49d4d098e75b38e0f69767f9c6a5e8ba",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        },
+        {
+          "file_id": 6045939,
+          "filename": "Healthy_2.rar",
+          "size_bytes": 1985992188,
+          "md5": "4400ef0beb8797abbd9fbadeea114c15",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        },
+        {
+          "file_id": 6420456,
+          "filename": "Maize_UG_Image_datasheet.pdf",
+          "size_bytes": 980490,
+          "md5": "98d02ec56f20c5aff514b748f4b34381",
+          "content_type": "application/pdf",
+          "downloaded": true,
+          "sha256": "11fa114a3eb901d812302494d4f30973f6dbdeca22c927816508beba5f684ce9",
+          "local_path": "data/raw/makerere-maize/source/Maize_UG_Image_datasheet.pdf"
+        },
+        {
+          "file_id": 6284851,
+          "filename": "MLB_1.rar",
+          "size_bytes": 2346662664,
+          "md5": "f47d5ad56dee3581d8e0bc9e1c2de5d1",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        },
+        {
+          "file_id": 6284853,
+          "filename": "MLB_2.rar",
+          "size_bytes": 1577334891,
+          "md5": "9ff8bc9301da75f5df55699aee506263",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        },
+        {
+          "file_id": 6299680,
+          "filename": "MSV_1.rar",
+          "size_bytes": 1817700375,
+          "md5": "1c027fdf4babc5942494457d4688d786",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        },
+        {
+          "file_id": 6299689,
+          "filename": "MSV_2.rar",
+          "size_bytes": 2619432288,
+          "md5": "95637881db5e98fc805ab6814c468d68",
+          "content_type": "application/x-rar-compressed",
+          "downloaded": false
+        }
+      ]
+    }
+  }
+}

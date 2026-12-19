@@ -1,0 +1,116 @@
+{
+  "model": "MobileNetV3-Small",
+  "pretrained_weights": "MobileNet_V3_Small_Weights.DEFAULT",
+  "stage": "experimental",
+  "crop": "maize",
+  "class_order": [
+    "common_rust",
+    "corn_leaf_blight",
+    "gray_leaf_spot",
+    "healthy",
+    "insects_damage"
+  ],
+  "device": "cpu",
+  "seed": 42,
+  "epochs": 2,
+  "batch_size": 16,
+  "train_size": 420,
+  "validation_size": 90,
+  "test_size": 90,
+  "history": [
+    {
+      "epoch": 1.0,
+      "train_loss": 0.6825017196791513,
+      "validation_accuracy": 0.8111111111111111,
+      "validation_macro_f1": 0.8106574972092213
+    },
+    {
+      "epoch": 2.0,
+      "train_loss": 0.28496659852209544,
+      "validation_accuracy": 0.8111111111111111,
+      "validation_macro_f1": 0.8144316203139732
+    }
+  ],
+  "test": {
+    "labels": [
+      "common_rust",
+      "corn_leaf_blight",
+      "gray_leaf_spot",
+      "healthy",
+      "insects_damage"
+    ],
+    "confusion_matrix": [
+      [
+        16,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        18,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        17
+      ]
+    ],
+    "per_class": {
+      "common_rust": {
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353,
+        "support": 18
+      },
+      "corn_leaf_blight": {
+        "precision": 1.0,
+        "recall": 0.1111111111111111,
+        "f1": 0.19999999999999998,
+        "support": 18
+      },
+      "gray_leaf_spot": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "support": 18
+      },
+      "healthy": {
+        "precision": 0.9473684210526315,
+        "recall": 1.0,
+        "f1": 0.972972972972973,
+        "support": 18
+      },
+      "insects_damage": {
+        "precision": 1.0,
+        "recall": 0.9444444444444444,
+        "f1": 0.9714285714285714,
+        "support": 18
+      }
+    },
+    "accuracy": 0.7888888888888889,
+    "macro_f1": 0.7504489363312893,
+    "sample_count": 90,
+    "loss": 0.44250704381201
+  }
+}

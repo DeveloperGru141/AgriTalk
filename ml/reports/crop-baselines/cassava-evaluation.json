@@ -1,0 +1,80 @@
+{
+  "model": "MobileNetV3-Small",
+  "pretrained_weights": "MobileNet_V3_Small_Weights.DEFAULT",
+  "stage": "experimental",
+  "crop": "cassava",
+  "class_order": [
+    "cassava_cb_cassava_blight",
+    "cassava_cm_cassava_mosaic",
+    "cassava_healthy_leaf"
+  ],
+  "device": "cpu",
+  "seed": 42,
+  "epochs": 2,
+  "batch_size": 16,
+  "train_size": 158,
+  "validation_size": 34,
+  "test_size": 36,
+  "history": [
+    {
+      "epoch": 1.0,
+      "train_loss": 0.5594445742383788,
+      "validation_accuracy": 0.9117647058823529,
+      "validation_macro_f1": 0.8737871324078221
+    },
+    {
+      "epoch": 2.0,
+      "train_loss": 0.1824408211285555,
+      "validation_accuracy": 0.9705882352941176,
+      "validation_macro_f1": 0.9628647214854111
+    }
+  ],
+  "test": {
+    "labels": [
+      "cassava_cb_cassava_blight",
+      "cassava_cm_cassava_mosaic",
+      "cassava_healthy_leaf"
+    ],
+    "confusion_matrix": [
+      [
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        13,
+        1
+      ],
+      [
+        0,
+        0,
+        14
+      ]
+    ],
+    "per_class": {
+      "cassava_cb_cassava_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 8
+      },
+      "cassava_cm_cassava_mosaic": {
+        "precision": 1.0,
+        "recall": 0.9285714285714286,
+        "f1": 0.962962962962963,
+        "support": 14
+      },
+      "cassava_healthy_leaf": {
+        "precision": 0.9333333333333333,
+        "recall": 1.0,
+        "f1": 0.9655172413793104,
+        "support": 14
+      }
+    },
+    "accuracy": 0.9722222222222222,
+    "macro_f1": 0.9761600681140911,
+    "sample_count": 36,
+    "loss": 0.17769253398809168
+  }
+}

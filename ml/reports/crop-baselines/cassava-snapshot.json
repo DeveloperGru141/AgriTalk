@@ -1,0 +1,19 @@
+{
+  "architecture": "MobileNetV3-Small transfer learning",
+  "artifact_sha256": "d6f846eca0d643faee2efb45d91e38aa5eb8fbd6832d33bcfecd1898660256c7",
+  "crop": "cassava",
+  "dataset_archive_sha256": "fe9cb61de71405a81bfe92c52bda1f37073fef4f715981c5b14c86b5c7acfa41",
+  "dataset_id": "InriaXagriscienceFM/cassava_tapioca_cassava_leaf_disease_tamil_nadu_classificati",
+  "dataset_version": "75b2fca6506665ec164efb5f0a5e47ab9223f068",
+  "evaluation_metrics": {
+    "accuracy": 0.9722222222222222,
+    "loss": 0.17769253398809168,
+    "macro_f1": 0.9761600681140911
+  },
+  "model_id": "agritalk-cassava-mobilenet-v3-small",
+  "preprocessing_version": "imagenet-mobilenet-v3-small-v1",
+  "schema_version": "1",
+  "seed": 42,
+  "split_manifest_sha256": "3672a8d067af5023672cb0216ae7ebb4c2754eb94a4f2a3eaefc70899a0454d7",
+  "version": "0.1.0"
+}

@@ -1,0 +1,2097 @@
+{
+  "acquired_at": "2026-12-19T09:31:10.413136+00:00",
+  "crop": "cassava",
+  "dataset_id": "InriaXagriscienceFM/cassava_tapioca_cassava_leaf_disease_tamil_nadu_classificati",
+  "dataset_revision": "75b2fca6506665ec164efb5f0a5e47ab9223f068",
+  "doi": "10.17632/3832tx2cb2.1",
+  "exact_duplicate_images": 0,
+  "invalid_or_missing_images": 0,
+  "license": "CC BY 4.0",
+  "near_duplicate_images_excluded": 0,
+  "preprocessing": "EXIF correction, RGB conversion, Lanczos resize to 256x256, JPEG quality 90",
+  "rows": [
+    {
+      "duplicate_group": "0227a557c9b3101a74a3529ddcd3d5d3e9f7ece193441e0ddb9d5056ee0741a5",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/0227a557c9b3101a.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 127,
+      "source_sha256": "0227a557c9b3101a74a3529ddcd3d5d3e9f7ece193441e0ddb9d5056ee0741a5",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "0347a30b12d5a05e8c2fba32a7d40cb175a82c69d964f197c42e71b5a29fcdc5",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/0347a30b12d5a05e.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 188,
+      "source_sha256": "0347a30b12d5a05e8c2fba32a7d40cb175a82c69d964f197c42e71b5a29fcdc5",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "034ef28caac5ba917be00719535d6ec8551c4e1ddee390bc02e1225b7a548575",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cb_cassava_blight/034ef28caac5ba91.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 47,
+      "source_sha256": "034ef28caac5ba917be00719535d6ec8551c4e1ddee390bc02e1225b7a548575",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "044512d77d3af002ffb38e4048eefb2b8ebee4b54f5e9f890704dca739288ae1",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/044512d77d3af002.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 161,
+      "source_sha256": "044512d77d3af002ffb38e4048eefb2b8ebee4b54f5e9f890704dca739288ae1",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "045e4eea398cfd8e00b7c52d98fd8d6f4b0235cd9f69353a573987f3cba3999d",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/045e4eea398cfd8e.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 160,
+      "source_sha256": "045e4eea398cfd8e00b7c52d98fd8d6f4b0235cd9f69353a573987f3cba3999d",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "0563cc5d7e050319edee4b3edab6bed714f64668e5c0f3cb09ce2548cc2ebe46",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/0563cc5d7e050319.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 31,
+      "source_sha256": "0563cc5d7e050319edee4b3edab6bed714f64668e5c0f3cb09ce2548cc2ebe46",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "05e7cec7cf16bfcb668e941edbabc0f8e41d25e8933eca4a40b775e19637cafc",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/05e7cec7cf16bfcb.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 4,
+      "source_sha256": "05e7cec7cf16bfcb668e941edbabc0f8e41d25e8933eca4a40b775e19637cafc",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "075c053cedd7ea9f77935da053d5baeff3ef007af943112dbe3c5ee6533f68aa",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/075c053cedd7ea9f.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 196,
+      "source_sha256": "075c053cedd7ea9f77935da053d5baeff3ef007af943112dbe3c5ee6533f68aa",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "08b4ff1a8072b6dc1cd624070e5d126e6deb12d656b48274789b533d0267981e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/08b4ff1a8072b6dc.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 23,
+      "source_sha256": "08b4ff1a8072b6dc1cd624070e5d126e6deb12d656b48274789b533d0267981e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "0904cb918ea4fbb0cb1eafc7c682fe976ead554399d801fbf4bbf51ae0df49dc",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/0904cb918ea4fbb0.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 24,
+      "source_sha256": "0904cb918ea4fbb0cb1eafc7c682fe976ead554399d801fbf4bbf51ae0df49dc",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "0969cbccd193f19ab113aeaf1ca8eefe316651a962701e8af29271f9f9a9f097",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/0969cbccd193f19a.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 143,
+      "source_sha256": "0969cbccd193f19ab113aeaf1ca8eefe316651a962701e8af29271f9f9a9f097",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "0b5efded325c8bc05f3a3737794b5ac0698056d3ba819815cd11771ccb4b4702",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/0b5efded325c8bc0.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 112,
+      "source_sha256": "0b5efded325c8bc05f3a3737794b5ac0698056d3ba819815cd11771ccb4b4702",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "0bb37e632bd052cb868efd6a4fbc9eba6fb6c2e7e7f69e3578a786332898fb3e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/0bb37e632bd052cb.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 178,
+      "source_sha256": "0bb37e632bd052cb868efd6a4fbc9eba6fb6c2e7e7f69e3578a786332898fb3e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "0e3a7d91b785d03317bbb796fbe1cc0e3c97bbab0c2f99a8678779d56725ac94",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cb_cassava_blight/0e3a7d91b785d033.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 26,
+      "source_sha256": "0e3a7d91b785d03317bbb796fbe1cc0e3c97bbab0c2f99a8678779d56725ac94",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "0e7b394aa2428780e63d1042b9e1e5b13495778924d91539f6b9c7e6dcbbc9eb",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/0e7b394aa2428780.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 169,
+      "source_sha256": "0e7b394aa2428780e63d1042b9e1e5b13495778924d91539f6b9c7e6dcbbc9eb",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "0f947728fefb8b720c353696e8182e9ade886ec53d28e3d0c8a5db096d7ae396",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/0f947728fefb8b72.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 167,
+      "source_sha256": "0f947728fefb8b720c353696e8182e9ade886ec53d28e3d0c8a5db096d7ae396",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "136f13ca3f933d9f2b5cee83b94bfceb1f9b4e102269c7a96068ee0b472b5d9c",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/136f13ca3f933d9f.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 14,
+      "source_sha256": "136f13ca3f933d9f2b5cee83b94bfceb1f9b4e102269c7a96068ee0b472b5d9c",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "14b4e9dba254539e6d4e30a5a116bcbc2069940b59ec737acfafc0006ff3b435",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/14b4e9dba254539e.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 124,
+      "source_sha256": "14b4e9dba254539e6d4e30a5a116bcbc2069940b59ec737acfafc0006ff3b435",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "1570824f0d81121efbf11ab4a73bcfae936402ea19659fdc286f1c609a5fca25",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/1570824f0d81121e.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 30,
+      "source_sha256": "1570824f0d81121efbf11ab4a73bcfae936402ea19659fdc286f1c609a5fca25",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "15799c0a779f2b436482984cc7327c8b0884f5900f58e7f46f6836c3569162af",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/15799c0a779f2b43.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 41,
+      "source_sha256": "15799c0a779f2b436482984cc7327c8b0884f5900f58e7f46f6836c3569162af",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "15aea5fda1d30579af5475528864770a8700d648b534cab6e68d77783d37c9b1",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/15aea5fda1d30579.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 56,
+      "source_sha256": "15aea5fda1d30579af5475528864770a8700d648b534cab6e68d77783d37c9b1",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "16739e89b14f55af610fbf9545cbcb4a249f39d621485dbd49a8a3b649236058",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/16739e89b14f55af.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 145,
+      "source_sha256": "16739e89b14f55af610fbf9545cbcb4a249f39d621485dbd49a8a3b649236058",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "17253f70fcd20d948782105ea8ac894a71f7330d0c0813316e4eaa2258b66852",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/17253f70fcd20d94.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 83,
+      "source_sha256": "17253f70fcd20d948782105ea8ac894a71f7330d0c0813316e4eaa2258b66852",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "18ac7d68de0542794e08ef8d9235bcbebe25fd782608818076ae0242b5436304",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/18ac7d68de054279.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 17,
+      "source_sha256": "18ac7d68de0542794e08ef8d9235bcbebe25fd782608818076ae0242b5436304",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "1d539d8c2b93dfc8a6b607d4b14ad8bb8a6bbee197706bf95d7be42ca7eb57b5",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/1d539d8c2b93dfc8.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 111,
+      "source_sha256": "1d539d8c2b93dfc8a6b607d4b14ad8bb8a6bbee197706bf95d7be42ca7eb57b5",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "1ec51410763861e6c7b1433e171d0616147bcd8ee783e1342118756b85ff15e1",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/1ec51410763861e6.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 149,
+      "source_sha256": "1ec51410763861e6c7b1433e171d0616147bcd8ee783e1342118756b85ff15e1",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "1f3e6338860dac44e7b1429e1d3a720bdf5f17c2423a8948366f5a2d072d4a0d",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/1f3e6338860dac44.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 37,
+      "source_sha256": "1f3e6338860dac44e7b1429e1d3a720bdf5f17c2423a8948366f5a2d072d4a0d",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "205535442642abb9b226bb79b6ad44d5e0bdf752b7ef267cf8c0a9c1e772a159",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/205535442642abb9.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 135,
+      "source_sha256": "205535442642abb9b226bb79b6ad44d5e0bdf752b7ef267cf8c0a9c1e772a159",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "21c79bcbde4b4baaa192f2b9d690764e22d5fe288ffe07f8d19f0a9e0c2793bb",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/21c79bcbde4b4baa.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 131,
+      "source_sha256": "21c79bcbde4b4baaa192f2b9d690764e22d5fe288ffe07f8d19f0a9e0c2793bb",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "2328b2458d400aae0b5249b54f1d8b17a0d738c26d37af2a295c92611db27d2e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/2328b2458d400aae.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 70,
+      "source_sha256": "2328b2458d400aae0b5249b54f1d8b17a0d738c26d37af2a295c92611db27d2e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "245ed8d0383d2bde6be411751a671db846a16b9297c7458f74ab186f13a4725a",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/245ed8d0383d2bde.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 180,
+      "source_sha256": "245ed8d0383d2bde6be411751a671db846a16b9297c7458f74ab186f13a4725a",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "25570b171477f528f1405f5cee3246a67191f1eab415cc7c3245ec7317ca75e0",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cb_cassava_blight/25570b171477f528.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 25,
+      "source_sha256": "25570b171477f528f1405f5cee3246a67191f1eab415cc7c3245ec7317ca75e0",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "259bf348b7f7783b91a7fc0594064750a63d9213f090236d83328907053a8deb",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/259bf348b7f7783b.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 86,
+      "source_sha256": "259bf348b7f7783b91a7fc0594064750a63d9213f090236d83328907053a8deb",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "265abaca3b88c10e02f863111e41479c5e21d541d4dd6b6d14df88de5075f137",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/265abaca3b88c10e.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 27,
+      "source_sha256": "265abaca3b88c10e02f863111e41479c5e21d541d4dd6b6d14df88de5075f137",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "2673be4b72bfe992032f86bb0d04c90119f2eedd38069689de063df931f1f6b9",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/2673be4b72bfe992.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 151,
+      "source_sha256": "2673be4b72bfe992032f86bb0d04c90119f2eedd38069689de063df931f1f6b9",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "27abb34b1fcbb80a9a11f42bcf642a55396d8f910470db697bdb778ecb582021",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/27abb34b1fcbb80a.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 92,
+      "source_sha256": "27abb34b1fcbb80a9a11f42bcf642a55396d8f910470db697bdb778ecb582021",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "27c967c522c6066b1f8663384951b3874e4a2af17f5746c8fb6761192fafac10",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/27c967c522c6066b.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 57,
+      "source_sha256": "27c967c522c6066b1f8663384951b3874e4a2af17f5746c8fb6761192fafac10",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "2a08e9e8d1d2f5773389dfe00c05d6492dd14618bf987cbd85c3e90bfb011778",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/2a08e9e8d1d2f577.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 93,
+      "source_sha256": "2a08e9e8d1d2f5773389dfe00c05d6492dd14618bf987cbd85c3e90bfb011778",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "2bfc65ef953c78ed3e6bcd1a516aa2250f3d28357cceb4706e8cc88a93e18230",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/2bfc65ef953c78ed.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 69,
+      "source_sha256": "2bfc65ef953c78ed3e6bcd1a516aa2250f3d28357cceb4706e8cc88a93e18230",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "2dbd6cbdfbd5c4cfab43a7a8c1236d58ff8fa87913ad1bb23ed09dd76ad1675c",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/2dbd6cbdfbd5c4cf.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 171,
+      "source_sha256": "2dbd6cbdfbd5c4cfab43a7a8c1236d58ff8fa87913ad1bb23ed09dd76ad1675c",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "2f2a3d5e8ac53b603edd3ac3bee586ca04cf4318bf467e5adc0cb31cacb90bbb",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/2f2a3d5e8ac53b60.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 166,
+      "source_sha256": "2f2a3d5e8ac53b603edd3ac3bee586ca04cf4318bf467e5adc0cb31cacb90bbb",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "30bee50afd4de28abccafe3cf28f46cad87cbaa933abe21379eebda18df5c0c5",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/30bee50afd4de28a.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 174,
+      "source_sha256": "30bee50afd4de28abccafe3cf28f46cad87cbaa933abe21379eebda18df5c0c5",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "30cccc540a50dd876fb4a388ab624382e039e1a52bf0c1a2b0824f76b3f5bf49",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/30cccc540a50dd87.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 214,
+      "source_sha256": "30cccc540a50dd876fb4a388ab624382e039e1a52bf0c1a2b0824f76b3f5bf49",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "33ca1431e7cf802f5a1e58773cc8505a8ac08b2029cee1c150916ec4eff24f5f",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/33ca1431e7cf802f.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 217,
+      "source_sha256": "33ca1431e7cf802f5a1e58773cc8505a8ac08b2029cee1c150916ec4eff24f5f",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "34422af53e1da11ae49609a09915dd550a3ef952f3b2c3a0b14c4704b1c51035",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/34422af53e1da11a.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 163,
+      "source_sha256": "34422af53e1da11ae49609a09915dd550a3ef952f3b2c3a0b14c4704b1c51035",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "34981b9d2c6e4c7ade25764dbf3e67fdadc19060322f5a073b9d86b289cfaa25",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/34981b9d2c6e4c7a.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 103,
+      "source_sha256": "34981b9d2c6e4c7ade25764dbf3e67fdadc19060322f5a073b9d86b289cfaa25",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "3696292aa238ec7493773b2981f10b7cf30f6528244e1d4b8e41b2b80b7bb38e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/3696292aa238ec74.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 223,
+      "source_sha256": "3696292aa238ec7493773b2981f10b7cf30f6528244e1d4b8e41b2b80b7bb38e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "4073caee588e34f649aac6b97b4c687067436138baf8c4f27fafa7a404b19b91",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/4073caee588e34f6.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 146,
+      "source_sha256": "4073caee588e34f649aac6b97b4c687067436138baf8c4f27fafa7a404b19b91",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "412ce8634965a239166641288580633e9be0683459d9d7a3bcf8540ad4ab05c8",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/412ce8634965a239.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 63,
+      "source_sha256": "412ce8634965a239166641288580633e9be0683459d9d7a3bcf8540ad4ab05c8",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "415997e5391f3df83ba3eae81bb45696bca7ebd83f7803d2f31521dd8292996d",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/415997e5391f3df8.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 50,
+      "source_sha256": "415997e5391f3df83ba3eae81bb45696bca7ebd83f7803d2f31521dd8292996d",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "41828a3d5aaa7b8a6961d51cb81734fc1983fc15c74f29bf92b6a96ba17755d6",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/41828a3d5aaa7b8a.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 52,
+      "source_sha256": "41828a3d5aaa7b8a6961d51cb81734fc1983fc15c74f29bf92b6a96ba17755d6",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "41a31385120fa4595fcacb6e49ebebd7bbcbdabf1c3e05034ba4df3805cb0194",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cb_cassava_blight/41a31385120fa459.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 7,
+      "source_sha256": "41a31385120fa4595fcacb6e49ebebd7bbcbdabf1c3e05034ba4df3805cb0194",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "43a180a055ee12825fff32cec28cc4ea49c812038f7625e98aaaec8542f6f4ca",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/43a180a055ee1282.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 227,
+      "source_sha256": "43a180a055ee12825fff32cec28cc4ea49c812038f7625e98aaaec8542f6f4ca",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "445738feda209d005a7b99c0c6ee5fee3e2b434b12420db056351996e1ff0af0",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/445738feda209d00.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 172,
+      "source_sha256": "445738feda209d005a7b99c0c6ee5fee3e2b434b12420db056351996e1ff0af0",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "45bbc18a9fcf30b2f7188f6cf3f4deb1ab725a6b12f3a48ed471a950d1cd3a4e",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cb_cassava_blight/45bbc18a9fcf30b2.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 33,
+      "source_sha256": "45bbc18a9fcf30b2f7188f6cf3f4deb1ab725a6b12f3a48ed471a950d1cd3a4e",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "460e713d9202884437e87eded41ee69d7a8dccf7f3ad1a5ea1e82a73103c5eeb",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/460e713d92028844.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 32,
+      "source_sha256": "460e713d9202884437e87eded41ee69d7a8dccf7f3ad1a5ea1e82a73103c5eeb",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "473e1d36f300228bc2470fcdb9d09d751b0199c260998544ae582fa6cfbf1d00",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/473e1d36f300228b.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 190,
+      "source_sha256": "473e1d36f300228bc2470fcdb9d09d751b0199c260998544ae582fa6cfbf1d00",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "4a257f9f030089e5bf6a4029ac14b83660c605e21f01b155f4870d5b32ec995d",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/4a257f9f030089e5.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 113,
+      "source_sha256": "4a257f9f030089e5bf6a4029ac14b83660c605e21f01b155f4870d5b32ec995d",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "4a92a245ee915259459475260d3305b60eedbfedd55b29dc3ba51a63b84952bd",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/4a92a245ee915259.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 181,
+      "source_sha256": "4a92a245ee915259459475260d3305b60eedbfedd55b29dc3ba51a63b84952bd",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "4ac54a406ef54eb7346c0fb68845e741efd889459896a2f84d1e63295aa2fede",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/4ac54a406ef54eb7.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 22,
+      "source_sha256": "4ac54a406ef54eb7346c0fb68845e741efd889459896a2f84d1e63295aa2fede",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "4afe81bf6d484404dd0c098d59caad500ec40a82838991243bc02327a3deb5c9",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/4afe81bf6d484404.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 82,
+      "source_sha256": "4afe81bf6d484404dd0c098d59caad500ec40a82838991243bc02327a3deb5c9",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "4bbe524a6858d7cec1b69f22e670826d0ce80fb1baa62eacefd6898d0b1cd117",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/4bbe524a6858d7ce.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 154,
+      "source_sha256": "4bbe524a6858d7cec1b69f22e670826d0ce80fb1baa62eacefd6898d0b1cd117",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "4c1d7401c89637fb8b06883bd6737620b09d4de1aaf3e8110304bc2041934dd0",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/4c1d7401c89637fb.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 202,
+      "source_sha256": "4c1d7401c89637fb8b06883bd6737620b09d4de1aaf3e8110304bc2041934dd0",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "4c365f0300f65c5751de72bd68d12e83ebfae485f8faab8da24c2f6bd6c6c193",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/4c365f0300f65c57.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 61,
+      "source_sha256": "4c365f0300f65c5751de72bd68d12e83ebfae485f8faab8da24c2f6bd6c6c193",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "4dc413059fd0bada1dd57e2cd574e906836f8cac91e6045d98642d99ae07b2e4",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/4dc413059fd0bada.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 182,
+      "source_sha256": "4dc413059fd0bada1dd57e2cd574e906836f8cac91e6045d98642d99ae07b2e4",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "4e90634d4a378490e277f885060e9b12e39d1ec54ad2b013dc28471bdc5d06c6",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/4e90634d4a378490.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 100,
+      "source_sha256": "4e90634d4a378490e277f885060e9b12e39d1ec54ad2b013dc28471bdc5d06c6",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "4ff968730c38c3023667f1f8a796cd8cf5e2d67019537846d84fda695ae03691",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/4ff968730c38c302.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 126,
+      "source_sha256": "4ff968730c38c3023667f1f8a796cd8cf5e2d67019537846d84fda695ae03691",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "5078f1a27ea8786f9d317ea17dba7ebdff46d8b6edc655fcf8509e3417a09928",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/5078f1a27ea8786f.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 162,
+      "source_sha256": "5078f1a27ea8786f9d317ea17dba7ebdff46d8b6edc655fcf8509e3417a09928",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "513b71f88c420ee5949c6bd3ca55f6fab9562b9818448aa0cf6686f8a2857ee2",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/513b71f88c420ee5.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 108,
+      "source_sha256": "513b71f88c420ee5949c6bd3ca55f6fab9562b9818448aa0cf6686f8a2857ee2",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "5437a3effb92f4200b61574338275953a73b4dc66c71ed49d55571ff9431e859",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/5437a3effb92f420.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 206,
+      "source_sha256": "5437a3effb92f4200b61574338275953a73b4dc66c71ed49d55571ff9431e859",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "557ccaa72f0c1bf008140a603b52ba184d6ef40895c63faaf99885708d2547fc",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/557ccaa72f0c1bf0.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 194,
+      "source_sha256": "557ccaa72f0c1bf008140a603b52ba184d6ef40895c63faaf99885708d2547fc",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "56211b92f24d38b8533c2385250681422754e3344c39e521358b8456270e81a4",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/56211b92f24d38b8.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 94,
+      "source_sha256": "56211b92f24d38b8533c2385250681422754e3344c39e521358b8456270e81a4",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "562b1909c5368bdc8fbaf766c3a0b75b3ed00adb4cdebdfee556dfcd176e7c08",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/562b1909c5368bdc.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 104,
+      "source_sha256": "562b1909c5368bdc8fbaf766c3a0b75b3ed00adb4cdebdfee556dfcd176e7c08",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "56384756dc9a9977102b4ce0e1a88d0c2b71da31f08f51d38b18014983a9ca86",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/56384756dc9a9977.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 49,
+      "source_sha256": "56384756dc9a9977102b4ce0e1a88d0c2b71da31f08f51d38b18014983a9ca86",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "564b162f38355daecee507552e43ffbf35261b59892aa0a29c4fbf448420d050",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/564b162f38355dae.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 134,
+      "source_sha256": "564b162f38355daecee507552e43ffbf35261b59892aa0a29c4fbf448420d050",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "5a48b7fb14ca120f38e559ebf11d2b964776e3ef54220fcca407e4866c0ff784",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/5a48b7fb14ca120f.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 175,
+      "source_sha256": "5a48b7fb14ca120f38e559ebf11d2b964776e3ef54220fcca407e4866c0ff784",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "5ca8296ca5870c249829536551d0c2c284d6e422fd70d27985bbef4e7eddb111",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/5ca8296ca5870c24.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 215,
+      "source_sha256": "5ca8296ca5870c249829536551d0c2c284d6e422fd70d27985bbef4e7eddb111",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "5cd13f56aa3b7f877a5811682f3017df9ae83ca6185b3909594af7b3a5e31eb8",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/5cd13f56aa3b7f87.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 212,
+      "source_sha256": "5cd13f56aa3b7f877a5811682f3017df9ae83ca6185b3909594af7b3a5e31eb8",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "5d8c96a27ca658314ef66794484e94b94d1f0f46817a405bad46fa53a596d744",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/5d8c96a27ca65831.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 141,
+      "source_sha256": "5d8c96a27ca658314ef66794484e94b94d1f0f46817a405bad46fa53a596d744",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "5f0efdcc030e38b8ca3a11813434456a05483dc83df46f90b45be51802eba127",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/5f0efdcc030e38b8.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 96,
+      "source_sha256": "5f0efdcc030e38b8ca3a11813434456a05483dc83df46f90b45be51802eba127",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "5fe720d033078903ad6f2603a2b83949e1e30b3e63abdf352df3a1d5c2829359",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/5fe720d033078903.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 173,
+      "source_sha256": "5fe720d033078903ad6f2603a2b83949e1e30b3e63abdf352df3a1d5c2829359",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "61cc66c991217f0d683c55f6c10a894acf5713ecdf24c63f5ddb87261e7e580b",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/61cc66c991217f0d.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 87,
+      "source_sha256": "61cc66c991217f0d683c55f6c10a894acf5713ecdf24c63f5ddb87261e7e580b",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "65b605508516c611088bab5029b841dd88272c8d667383d818fd4c718fb21d75",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/65b605508516c611.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 213,
+      "source_sha256": "65b605508516c611088bab5029b841dd88272c8d667383d818fd4c718fb21d75",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "6747da5a4aa4d911f65d8bcf004426d85f68fb2c116dcdfbcdc9cc12096cff65",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/6747da5a4aa4d911.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 192,
+      "source_sha256": "6747da5a4aa4d911f65d8bcf004426d85f68fb2c116dcdfbcdc9cc12096cff65",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "6758189e86dd902f83017ed443ac08482b1c79c41fd2e0ba63be889013451c78",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/6758189e86dd902f.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 119,
+      "source_sha256": "6758189e86dd902f83017ed443ac08482b1c79c41fd2e0ba63be889013451c78",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "6846c5df6b179a7eb35954115bda4e15a2c3ff5569afa88a0fa7eb04f12138a1",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/6846c5df6b179a7e.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 29,
+      "source_sha256": "6846c5df6b179a7eb35954115bda4e15a2c3ff5569afa88a0fa7eb04f12138a1",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "68bb5e4e23806adaf7d327381387773935850c4da01432252da05ae861227fad",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/68bb5e4e23806ada.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 60,
+      "source_sha256": "68bb5e4e23806adaf7d327381387773935850c4da01432252da05ae861227fad",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "6c8428b05eaf4a098858ec9703a6d0602937211a6da77189709a25d8b96c318e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/6c8428b05eaf4a09.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 107,
+      "source_sha256": "6c8428b05eaf4a098858ec9703a6d0602937211a6da77189709a25d8b96c318e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "6d0e6b8142999a0dd0e2e254d3d098ac0125f0a5f116cafc75ab1222540cc678",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/6d0e6b8142999a0d.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 216,
+      "source_sha256": "6d0e6b8142999a0dd0e2e254d3d098ac0125f0a5f116cafc75ab1222540cc678",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "6d7bf4a6889d69b4e0a383ba255c77662fc0fb112f948e91a8a89f7eabb11e4e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/6d7bf4a6889d69b4.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 116,
+      "source_sha256": "6d7bf4a6889d69b4e0a383ba255c77662fc0fb112f948e91a8a89f7eabb11e4e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "704e7431189842711468a68b88af82fa398a3e867789afd17d67a8f67440af74",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/704e743118984271.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 164,
+      "source_sha256": "704e7431189842711468a68b88af82fa398a3e867789afd17d67a8f67440af74",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "72361c2b087ce04b90e8cbb1c88daf202c491bb939d55450eabc3deb3d5912c9",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/72361c2b087ce04b.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 142,
+      "source_sha256": "72361c2b087ce04b90e8cbb1c88daf202c491bb939d55450eabc3deb3d5912c9",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "72d8b7bfa675991364fd78795ec7e909bed4205cf9d3718825881f9453f8d512",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/72d8b7bfa6759913.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 165,
+      "source_sha256": "72d8b7bfa675991364fd78795ec7e909bed4205cf9d3718825881f9453f8d512",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "74b1c6cae69155196124afe4484e9e7d0f4695170698579d02df7cf03853b139",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/74b1c6cae6915519.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 102,
+      "source_sha256": "74b1c6cae69155196124afe4484e9e7d0f4695170698579d02df7cf03853b139",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "767847766f67807755287d7c12dded9b834459c645719e90a6cefcf28b69c0ef",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/767847766f678077.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 197,
+      "source_sha256": "767847766f67807755287d7c12dded9b834459c645719e90a6cefcf28b69c0ef",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "7a8edd192e85b4c26a996073a745e55f66ba88063fa80caae7d82f2d12439bca",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/7a8edd192e85b4c2.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 2,
+      "source_sha256": "7a8edd192e85b4c26a996073a745e55f66ba88063fa80caae7d82f2d12439bca",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "7abe5449ca85a21d669992ca37025664f9423b2c9f8e517370f6021c1ea38362",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/7abe5449ca85a21d.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 45,
+      "source_sha256": "7abe5449ca85a21d669992ca37025664f9423b2c9f8e517370f6021c1ea38362",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "7b16c58b81b9604c4c6bb23da30d0f27d41aec5b1779b17705df81b378f797ef",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/7b16c58b81b9604c.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 204,
+      "source_sha256": "7b16c58b81b9604c4c6bb23da30d0f27d41aec5b1779b17705df81b378f797ef",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "7bd170ae1f80f4dee33b570c8dc21ed71a204e446ef3d7c970bedd7507bca984",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/7bd170ae1f80f4de.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 158,
+      "source_sha256": "7bd170ae1f80f4dee33b570c8dc21ed71a204e446ef3d7c970bedd7507bca984",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "7d79616a81778d14ab22e498bc3ddb6156d3d26ec23c69a0bbaf31be9167e01d",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/7d79616a81778d14.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 79,
+      "source_sha256": "7d79616a81778d14ab22e498bc3ddb6156d3d26ec23c69a0bbaf31be9167e01d",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "7d8047224f798adb7000a5a87e8f24b362c0aff3bb686fe1643e8de251076f54",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/7d8047224f798adb.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 209,
+      "source_sha256": "7d8047224f798adb7000a5a87e8f24b362c0aff3bb686fe1643e8de251076f54",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "7e245d8407cdbd186656a04d50b913174b2f9623fd38179e15d3ebc85657889b",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/7e245d8407cdbd18.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 109,
+      "source_sha256": "7e245d8407cdbd186656a04d50b913174b2f9623fd38179e15d3ebc85657889b",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "804030661e1b0c8d1672b6be55450273d0f9702e6aec2dba9364cb52cd62520b",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/804030661e1b0c8d.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 85,
+      "source_sha256": "804030661e1b0c8d1672b6be55450273d0f9702e6aec2dba9364cb52cd62520b",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "80ddba3c042ed74bbebafadd97341500a2b53670a24b62b7d442aa661273d824",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cb_cassava_blight/80ddba3c042ed74b.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 35,
+      "source_sha256": "80ddba3c042ed74bbebafadd97341500a2b53670a24b62b7d442aa661273d824",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "80f3cec90d1a376fc9baf22c0ea3e80fdf74bd4ae523fdcf2fb165d1e36f48e7",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/80f3cec90d1a376f.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 78,
+      "source_sha256": "80f3cec90d1a376fc9baf22c0ea3e80fdf74bd4ae523fdcf2fb165d1e36f48e7",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "81e4286ffa018d7d223e96d1ce4c0125a20b92ac4f25d013a4c0ba84b66bdecf",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/81e4286ffa018d7d.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 15,
+      "source_sha256": "81e4286ffa018d7d223e96d1ce4c0125a20b92ac4f25d013a4c0ba84b66bdecf",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "83a9ea874b964a71747c127f42b8af0b18382404813361026140be4f8bd4c9cc",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/83a9ea874b964a71.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 219,
+      "source_sha256": "83a9ea874b964a71747c127f42b8af0b18382404813361026140be4f8bd4c9cc",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "85d0534c76c198ff474ab7fe1290b6f1459cc05a2721a9b7b1b1860e6a169442",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/85d0534c76c198ff.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 12,
+      "source_sha256": "85d0534c76c198ff474ab7fe1290b6f1459cc05a2721a9b7b1b1860e6a169442",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "87e89d338911dd4936cebc4bdb81337ba5383f8f5d93ad3336952e0d08643701",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/87e89d338911dd49.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 36,
+      "source_sha256": "87e89d338911dd4936cebc4bdb81337ba5383f8f5d93ad3336952e0d08643701",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "882ada23b1ba660d2a3dacb9b5fa4c58c5209ed11f0ec5c397684464850d99cf",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/882ada23b1ba660d.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 11,
+      "source_sha256": "882ada23b1ba660d2a3dacb9b5fa4c58c5209ed11f0ec5c397684464850d99cf",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "8969348ea2394c0da9e3287907f36f6bff214cb41852a9964fb471555b2e6154",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/8969348ea2394c0d.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 72,
+      "source_sha256": "8969348ea2394c0da9e3287907f36f6bff214cb41852a9964fb471555b2e6154",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "8a39c8adb8f0def4e9202e214d9850ca21f863547b73c4db6d1e10509716f8c9",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/8a39c8adb8f0def4.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 187,
+      "source_sha256": "8a39c8adb8f0def4e9202e214d9850ca21f863547b73c4db6d1e10509716f8c9",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "8b3bbac60e4eb3d1f8936cb332142c1baf0680dd8adcea7b8b1343413a600091",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/8b3bbac60e4eb3d1.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 114,
+      "source_sha256": "8b3bbac60e4eb3d1f8936cb332142c1baf0680dd8adcea7b8b1343413a600091",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "8c9e3fb560f4c1813d7298dadc6df3837a912b4ac57f83634fc63bc2bac8ad6b",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cb_cassava_blight/8c9e3fb560f4c181.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 42,
+      "source_sha256": "8c9e3fb560f4c1813d7298dadc6df3837a912b4ac57f83634fc63bc2bac8ad6b",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "8ca2b9d8f02226bdf86e373945961c74a8120232c36b81c1403bf42c2a87564e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/8ca2b9d8f02226bd.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 38,
+      "source_sha256": "8ca2b9d8f02226bdf86e373945961c74a8120232c36b81c1403bf42c2a87564e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "8fb8801231056dfe33103de76637d66a3ae87f48317af4c9e7e43f12c838792d",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/8fb8801231056dfe.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 198,
+      "source_sha256": "8fb8801231056dfe33103de76637d66a3ae87f48317af4c9e7e43f12c838792d",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "9036c5057c99e6252b028a75806112d2c40afe131eeecae999caf19026ebe528",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/9036c5057c99e625.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 39,
+      "source_sha256": "9036c5057c99e6252b028a75806112d2c40afe131eeecae999caf19026ebe528",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "912420eb80fbc2625cfd32fe448de3b25e6d1ab3760286bac78a52c951c15753",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/912420eb80fbc262.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 62,
+      "source_sha256": "912420eb80fbc2625cfd32fe448de3b25e6d1ab3760286bac78a52c951c15753",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "91825077a11ba1929fa8d7f9c9564fd86cedbe933b2aaebe320ff925a1fc1a41",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/91825077a11ba192.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 221,
+      "source_sha256": "91825077a11ba1929fa8d7f9c9564fd86cedbe933b2aaebe320ff925a1fc1a41",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "91ad292fc1d567bef0ce6877eb8db56bd81fb0cf4b3549a12fb49194f41bf16f",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/91ad292fc1d567be.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 75,
+      "source_sha256": "91ad292fc1d567bef0ce6877eb8db56bd81fb0cf4b3549a12fb49194f41bf16f",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "920fb96a80cea2933aa3866b60aa4e6b9e976ffab2a3303d68f4b969588249df",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/920fb96a80cea293.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 179,
+      "source_sha256": "920fb96a80cea2933aa3866b60aa4e6b9e976ffab2a3303d68f4b969588249df",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "92fef61466afb0460e1452a1a92bf27e3be42bbf1f2a7f24444b7fa6b36270e4",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/92fef61466afb046.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 97,
+      "source_sha256": "92fef61466afb0460e1452a1a92bf27e3be42bbf1f2a7f24444b7fa6b36270e4",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "9368ae5f9ac61dca2e5a589da10a3f9231bd3bd69be3be809ad32180c3242d9c",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cb_cassava_blight/9368ae5f9ac61dca.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 18,
+      "source_sha256": "9368ae5f9ac61dca2e5a589da10a3f9231bd3bd69be3be809ad32180c3242d9c",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "957af5ef9fb8cc2aaee90f7f32dd8018eacca3ca5120064eabadebb6425a44a8",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/957af5ef9fb8cc2a.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 207,
+      "source_sha256": "957af5ef9fb8cc2aaee90f7f32dd8018eacca3ca5120064eabadebb6425a44a8",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "95c888396060d520ef01b8422de78f6b26f85800590c5ae068b8fe5cf251734f",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/95c888396060d520.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 137,
+      "source_sha256": "95c888396060d520ef01b8422de78f6b26f85800590c5ae068b8fe5cf251734f",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "97e39908d482119d61c93298273d34e87ba07d6ec8cf287325857e7ba5b94ed0",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/97e39908d482119d.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 3,
+      "source_sha256": "97e39908d482119d61c93298273d34e87ba07d6ec8cf287325857e7ba5b94ed0",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "97e8015a27a372833f115cba60767ba906ad7658dc95e297a3e9da6fb93b36d4",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/97e8015a27a37283.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 189,
+      "source_sha256": "97e8015a27a372833f115cba60767ba906ad7658dc95e297a3e9da6fb93b36d4",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "987bb2bbe7180153bebbabc2c5aec776cde4de7e328c8435f78881b6c336e913",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/987bb2bbe7180153.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 210,
+      "source_sha256": "987bb2bbe7180153bebbabc2c5aec776cde4de7e328c8435f78881b6c336e913",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "9a07c8d93a431c2d389962a177c476a00844bf73a99ae2a5d5ad557a38931a32",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/9a07c8d93a431c2d.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 101,
+      "source_sha256": "9a07c8d93a431c2d389962a177c476a00844bf73a99ae2a5d5ad557a38931a32",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "9bfa5b04b51f1bb5cd614519a6e1d09f84512375d42c0ee99abc039199dc09c4",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/9bfa5b04b51f1bb5.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 5,
+      "source_sha256": "9bfa5b04b51f1bb5cd614519a6e1d09f84512375d42c0ee99abc039199dc09c4",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "9c9954ffeefee6e429583679e9bfde1dd1b0ed9f97e22a31ca695d8e4a119445",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/9c9954ffeefee6e4.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 110,
+      "source_sha256": "9c9954ffeefee6e429583679e9bfde1dd1b0ed9f97e22a31ca695d8e4a119445",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "9f60aa81aa96b54bef8f80e130b3118440a6e347e575babb8ead156421e0f485",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/9f60aa81aa96b54b.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 203,
+      "source_sha256": "9f60aa81aa96b54bef8f80e130b3118440a6e347e575babb8ead156421e0f485",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "a00f152a8eebef8cad9eda820ef2f5de7201ac6a2605ec93f3734d79a69b081f",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/a00f152a8eebef8c.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 106,
+      "source_sha256": "a00f152a8eebef8cad9eda820ef2f5de7201ac6a2605ec93f3734d79a69b081f",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "a10788e8d480c5571b45ecbf8b58cb3876ef30aa942b7b98287144ff40787148",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/a10788e8d480c557.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 54,
+      "source_sha256": "a10788e8d480c5571b45ecbf8b58cb3876ef30aa942b7b98287144ff40787148",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "a19425288b7c0ffc99ad4ab86a48dc83e2e4d46d402e161d24bd2a4a5bd884fd",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/a19425288b7c0ffc.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 220,
+      "source_sha256": "a19425288b7c0ffc99ad4ab86a48dc83e2e4d46d402e161d24bd2a4a5bd884fd",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "a20c2e5978d4aea0c364d23a6022bb89ab944f458f39557e2bacc34d6ce9b33a",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/a20c2e5978d4aea0.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 153,
+      "source_sha256": "a20c2e5978d4aea0c364d23a6022bb89ab944f458f39557e2bacc34d6ce9b33a",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "a38a1063f0f3a993ea27ca52d8f6a9e1d980f94d9344f283a1397782574cc5d0",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/a38a1063f0f3a993.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 140,
+      "source_sha256": "a38a1063f0f3a993ea27ca52d8f6a9e1d980f94d9344f283a1397782574cc5d0",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "a3f585d2c7af1d7ff3ba0f770c498fbabf1e730f03743f3bbc5c1c28c1baad9b",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/a3f585d2c7af1d7f.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 155,
+      "source_sha256": "a3f585d2c7af1d7ff3ba0f770c498fbabf1e730f03743f3bbc5c1c28c1baad9b",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "a45d2ba5df69188f1074f2cfeb025bd5937938e2734444b5f3a20dd9097bc6a4",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/a45d2ba5df69188f.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 200,
+      "source_sha256": "a45d2ba5df69188f1074f2cfeb025bd5937938e2734444b5f3a20dd9097bc6a4",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "a5610bf299c6af79d887174f59d1b8a6007b3e92d7bb5610bf188b81c576bbbd",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/a5610bf299c6af79.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 222,
+      "source_sha256": "a5610bf299c6af79d887174f59d1b8a6007b3e92d7bb5610bf188b81c576bbbd",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "a632bc623f46894e8e9d3483f5854a75edfa9d21d9726bb4ccf59260dd02a24d",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/a632bc623f46894e.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 132,
+      "source_sha256": "a632bc623f46894e8e9d3483f5854a75edfa9d21d9726bb4ccf59260dd02a24d",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "a71d49c9df56044e95a7a559ff80f23d5ccf9cbec0771d40e854220185c4a56c",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/a71d49c9df56044e.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 71,
+      "source_sha256": "a71d49c9df56044e95a7a559ff80f23d5ccf9cbec0771d40e854220185c4a56c",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "a77e4f556bf1f6be0c5c8b15ea514baa9f75d429fc33614d8e74496173a29d91",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/a77e4f556bf1f6be.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 117,
+      "source_sha256": "a77e4f556bf1f6be0c5c8b15ea514baa9f75d429fc33614d8e74496173a29d91",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "a8d7fe0f606356bc839c60667f6639f2936996e35b44146269e86a68b9fd52a5",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/a8d7fe0f606356bc.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 176,
+      "source_sha256": "a8d7fe0f606356bc839c60667f6639f2936996e35b44146269e86a68b9fd52a5",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "a9d22d79577385af3dea6fc55f86811c2d53e7cd20ce67e8072d5a7f0330849c",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/a9d22d79577385af.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 157,
+      "source_sha256": "a9d22d79577385af3dea6fc55f86811c2d53e7cd20ce67e8072d5a7f0330849c",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "ab5ba5e0476d5fdab95740e0ede4a5ff7d307d408e7b54045b6b38ad2e87587f",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/ab5ba5e0476d5fda.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 201,
+      "source_sha256": "ab5ba5e0476d5fdab95740e0ede4a5ff7d307d408e7b54045b6b38ad2e87587f",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "ad208bb3821ea82529a734a52cb638019aef48b61134d2bddab0320a660a8e10",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/ad208bb3821ea825.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 195,
+      "source_sha256": "ad208bb3821ea82529a734a52cb638019aef48b61134d2bddab0320a660a8e10",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "aebcc25b04a4240b44c826da2380a8da0623e423f2e75e9357de2295a1bcd3d5",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/aebcc25b04a4240b.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 84,
+      "source_sha256": "aebcc25b04a4240b44c826da2380a8da0623e423f2e75e9357de2295a1bcd3d5",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "af325d1202b4c648de866edf48bb98603f20a2ec568c76a5dd275e409d245a63",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/af325d1202b4c648.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 21,
+      "source_sha256": "af325d1202b4c648de866edf48bb98603f20a2ec568c76a5dd275e409d245a63",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "af71c977f0a8ca16192d97bb3c7252d1a53d7d8beedfc4e4334d0748bb7b381b",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/af71c977f0a8ca16.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 105,
+      "source_sha256": "af71c977f0a8ca16192d97bb3c7252d1a53d7d8beedfc4e4334d0748bb7b381b",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "b04e759f3aa95f1fdc8d7aad0960d240c768ecd3038142bcf5259ca97a5dd712",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/b04e759f3aa95f1f.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 73,
+      "source_sha256": "b04e759f3aa95f1fdc8d7aad0960d240c768ecd3038142bcf5259ca97a5dd712",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "b100633b978d105674b94dd6fba25fd13cdd6045924062f120cb8fe0b84eec49",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/b100633b978d1056.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 156,
+      "source_sha256": "b100633b978d105674b94dd6fba25fd13cdd6045924062f120cb8fe0b84eec49",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "b1e6653ad69003d1cec228ff28451c8f2840cbe791a86d41885f5aa466b0451e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/b1e6653ad69003d1.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 186,
+      "source_sha256": "b1e6653ad69003d1cec228ff28451c8f2840cbe791a86d41885f5aa466b0451e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "b20c7f32eb35f55cd388138d946fc52d5348947718589816ec92740557145776",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cb_cassava_blight/b20c7f32eb35f55c.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 0,
+      "source_sha256": "b20c7f32eb35f55cd388138d946fc52d5348947718589816ec92740557145776",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "b3e84c7b37439ddd044e296104b63eede3480242fee889abfa387454c754b9d3",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/b3e84c7b37439ddd.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 138,
+      "source_sha256": "b3e84c7b37439ddd044e296104b63eede3480242fee889abfa387454c754b9d3",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "b441eb9f3ff5d0135dd4e5eaf7acfacc5e1ec9ee847600e1d7b0d606e2ca51f6",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/b441eb9f3ff5d013.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 208,
+      "source_sha256": "b441eb9f3ff5d0135dd4e5eaf7acfacc5e1ec9ee847600e1d7b0d606e2ca51f6",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "b696e6982184091e815246e4930ba48f6ad87aecb9fbf46ede7657dfa19a1f9e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/b696e6982184091e.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 125,
+      "source_sha256": "b696e6982184091e815246e4930ba48f6ad87aecb9fbf46ede7657dfa19a1f9e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "b7f30fc0a44a2d4bcd086cf88025459833213bd15f0f258e7d7f95d7415baec1",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/b7f30fc0a44a2d4b.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 77,
+      "source_sha256": "b7f30fc0a44a2d4bcd086cf88025459833213bd15f0f258e7d7f95d7415baec1",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "bae34514f538fa47b156187be97524db444a3b1cccf7054acf0b3c027ed69baf",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/bae34514f538fa47.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 226,
+      "source_sha256": "bae34514f538fa47b156187be97524db444a3b1cccf7054acf0b3c027ed69baf",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "bb7ce2ebb131477bb3754690d529390592c00be5657aff534e9dc6d4cf61c268",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/bb7ce2ebb131477b.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 89,
+      "source_sha256": "bb7ce2ebb131477bb3754690d529390592c00be5657aff534e9dc6d4cf61c268",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "bb9a04d8e2b1c3ee86a12d6773fe042842a10210e3773546190e665354e46c85",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/bb9a04d8e2b1c3ee.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 121,
+      "source_sha256": "bb9a04d8e2b1c3ee86a12d6773fe042842a10210e3773546190e665354e46c85",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "bc1ff44c2e2873e756b10d95c5d90678e0509c8776d50b4d5682bd6abb64ebd9",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/bc1ff44c2e2873e7.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 225,
+      "source_sha256": "bc1ff44c2e2873e756b10d95c5d90678e0509c8776d50b4d5682bd6abb64ebd9",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "bd1f369382c7ed3d41a6ba98fbe2b65aec7d2d36756229d3f2eaee92327b543f",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/bd1f369382c7ed3d.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 16,
+      "source_sha256": "bd1f369382c7ed3d41a6ba98fbe2b65aec7d2d36756229d3f2eaee92327b543f",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "bd29b7321df91edd856f9a2c30cd9950c32eb25b6640580c0d3a9c78f918bb61",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/bd29b7321df91edd.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 48,
+      "source_sha256": "bd29b7321df91edd856f9a2c30cd9950c32eb25b6640580c0d3a9c78f918bb61",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "bd6e737789cefd2dacb7bd26357541de418e6030d3bb2c00f50609bae67da100",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/bd6e737789cefd2d.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 46,
+      "source_sha256": "bd6e737789cefd2dacb7bd26357541de418e6030d3bb2c00f50609bae67da100",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "bd758667517d0d4ab889a0b7422392e14ac98d1061376d24783618e35b351943",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cb_cassava_blight/bd758667517d0d4a.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 43,
+      "source_sha256": "bd758667517d0d4ab889a0b7422392e14ac98d1061376d24783618e35b351943",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "bed48acc0d01a3e5ea89ce663fc4218448b8389ce79b38fa87e8dfe0a55132ef",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/bed48acc0d01a3e5.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 81,
+      "source_sha256": "bed48acc0d01a3e5ea89ce663fc4218448b8389ce79b38fa87e8dfe0a55132ef",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "bfd228b8ccf665766a24147427be0943bf95a912580b4a0e4704e81a91f8455c",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/bfd228b8ccf66576.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 144,
+      "source_sha256": "bfd228b8ccf665766a24147427be0943bf95a912580b4a0e4704e81a91f8455c",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "c14dc1282246fb20db297a40249283810f1d90b93012eec4ad3cea4ca7d7ac94",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/c14dc1282246fb20.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 130,
+      "source_sha256": "c14dc1282246fb20db297a40249283810f1d90b93012eec4ad3cea4ca7d7ac94",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "c1688b4a2b6ba75cc5256816404b4476e51275c4163f969934fe21a2a5b04511",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cb_cassava_blight/c1688b4a2b6ba75c.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 44,
+      "source_sha256": "c1688b4a2b6ba75cc5256816404b4476e51275c4163f969934fe21a2a5b04511",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "c30236f7faf04e5a82214f90676c37a5dbc3fa6460b5609534d25bca5e02d41b",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/c30236f7faf04e5a.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 13,
+      "source_sha256": "c30236f7faf04e5a82214f90676c37a5dbc3fa6460b5609534d25bca5e02d41b",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "c34a15c03444a9d731cda0b46fee4d8cd55674271708e83b773006163492f944",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/c34a15c03444a9d7.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 6,
+      "source_sha256": "c34a15c03444a9d731cda0b46fee4d8cd55674271708e83b773006163492f944",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "c4115cafdca714825c9b06f1a47511af1f915ba05e3dc80eb6b99a867124cc80",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/c4115cafdca71482.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 150,
+      "source_sha256": "c4115cafdca714825c9b06f1a47511af1f915ba05e3dc80eb6b99a867124cc80",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "c4283737575cdde60983b9f6981a5c7e4edea512c7a5af262fbf01733bb76954",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/c4283737575cdde6.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 129,
+      "source_sha256": "c4283737575cdde60983b9f6981a5c7e4edea512c7a5af262fbf01733bb76954",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "c45701d8eac19fe1f4db60f0e02f506406c1a2fd7781af78ddd9bf624cceb9c4",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/c45701d8eac19fe1.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 218,
+      "source_sha256": "c45701d8eac19fe1f4db60f0e02f506406c1a2fd7781af78ddd9bf624cceb9c4",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "c477876fa516e9db4ecbd2d755d1979ae8d9a3cc29b1039bd54dd947df0f105e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/c477876fa516e9db.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 20,
+      "source_sha256": "c477876fa516e9db4ecbd2d755d1979ae8d9a3cc29b1039bd54dd947df0f105e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "c47891e071e2b4bc68cde6e34ee1e5ee5cb66de864015a8cd3f3ca61174dc565",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/c47891e071e2b4bc.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 68,
+      "source_sha256": "c47891e071e2b4bc68cde6e34ee1e5ee5cb66de864015a8cd3f3ca61174dc565",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "c56085b453adee941e5a512f2b84b8ada04489089b27987889b8578fdf9059ec",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/c56085b453adee94.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 177,
+      "source_sha256": "c56085b453adee941e5a512f2b84b8ada04489089b27987889b8578fdf9059ec",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "c85afee0911ccfc8fb2e6672920d8f83d3e210ce50c98e97446d8a8ccb062838",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/c85afee0911ccfc8.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 184,
+      "source_sha256": "c85afee0911ccfc8fb2e6672920d8f83d3e210ce50c98e97446d8a8ccb062838",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "c8bc9354f96d4e9bd91d30beab672c549ceefa7e9a607560d5516cc11fe4bf58",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/c8bc9354f96d4e9b.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 211,
+      "source_sha256": "c8bc9354f96d4e9bd91d30beab672c549ceefa7e9a607560d5516cc11fe4bf58",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "c9216791197dddcc064ff26a9bcb51384a108d624e2bcfc513f59e1018f4398d",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/c9216791197dddcc.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 148,
+      "source_sha256": "c9216791197dddcc064ff26a9bcb51384a108d624e2bcfc513f59e1018f4398d",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "cdc1fc1a4b7d2f5f3e875b5e276b22b47946221a3db7b8e85c9aaf9f78003600",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/cdc1fc1a4b7d2f5f.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 99,
+      "source_sha256": "cdc1fc1a4b7d2f5f3e875b5e276b22b47946221a3db7b8e85c9aaf9f78003600",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "ce20f370d31a2e941bd415d511dadb413d3d9a0625c5e06e4a6927200ea5eb83",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/ce20f370d31a2e94.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 193,
+      "source_sha256": "ce20f370d31a2e941bd415d511dadb413d3d9a0625c5e06e4a6927200ea5eb83",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "d098772760ffe63678efdfe78d2588ece29e0d8f99af2179363f0a78688fd48d",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/d098772760ffe636.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 95,
+      "source_sha256": "d098772760ffe63678efdfe78d2588ece29e0d8f99af2179363f0a78688fd48d",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "d168c94f7deed23f42a7b4989599a440f9b9db0e28f4d1a03974eb418b4afd48",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/d168c94f7deed23f.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 133,
+      "source_sha256": "d168c94f7deed23f42a7b4989599a440f9b9db0e28f4d1a03974eb418b4afd48",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "d2398f8f387a095d14afee79875ce680e4eae45ed8be6931fe014d796c86bcd4",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/d2398f8f387a095d.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 170,
+      "source_sha256": "d2398f8f387a095d14afee79875ce680e4eae45ed8be6931fe014d796c86bcd4",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "d2de340b84dea025be9529cc75c7990e1ad4b24c1cc34719e9f23810cf4312e4",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/d2de340b84dea025.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 224,
+      "source_sha256": "d2de340b84dea025be9529cc75c7990e1ad4b24c1cc34719e9f23810cf4312e4",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "d31dbd9623e9297264685330653ea71ca930def8114611b1a683253fd943903d",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/d31dbd9623e92972.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 185,
+      "source_sha256": "d31dbd9623e9297264685330653ea71ca930def8114611b1a683253fd943903d",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "d36ecc4094a2eb52fbe16e32f9353d53af7b6f4f768e9dae94757a66a20afe96",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/d36ecc4094a2eb52.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 199,
+      "source_sha256": "d36ecc4094a2eb52fbe16e32f9353d53af7b6f4f768e9dae94757a66a20afe96",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "d874864bbdb611aebe5e498439722beea25642284e1043e2b4435fe7a0b25631",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/d874864bbdb611ae.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 59,
+      "source_sha256": "d874864bbdb611aebe5e498439722beea25642284e1043e2b4435fe7a0b25631",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "d8b69ef3163d8737e2eb2ba9f60deca9427f43e6a3c17ace2707fccf8518224e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/d8b69ef3163d8737.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 123,
+      "source_sha256": "d8b69ef3163d8737e2eb2ba9f60deca9427f43e6a3c17ace2707fccf8518224e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "d8fc0b0d7c902c27dbd6b955ceb5f10c65432526c08417a0e9e31336569b8a3e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/d8fc0b0d7c902c27.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 34,
+      "source_sha256": "d8fc0b0d7c902c27dbd6b955ceb5f10c65432526c08417a0e9e31336569b8a3e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "da5250e1795d843982f1c02b2240c1252e866a67c539c3e1d375e77bbfb535d4",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/da5250e1795d8439.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 191,
+      "source_sha256": "da5250e1795d843982f1c02b2240c1252e866a67c539c3e1d375e77bbfb535d4",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "dab61cef21fc0e776313d41a70dbb02fb88a2ab6bdab081ff8e62ca83ba35873",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/dab61cef21fc0e77.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 136,
+      "source_sha256": "dab61cef21fc0e776313d41a70dbb02fb88a2ab6bdab081ff8e62ca83ba35873",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "db4c6d90efa80ae25285dfeee6cf731baa6717e0be50232cf913b384e6a00d89",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/db4c6d90efa80ae2.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 55,
+      "source_sha256": "db4c6d90efa80ae25285dfeee6cf731baa6717e0be50232cf913b384e6a00d89",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "dbfbbcf593f98badc274265199280e34c75aab93c8800ab0b024f3f0e12f720d",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cb_cassava_blight/dbfbbcf593f98bad.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 19,
+      "source_sha256": "dbfbbcf593f98badc274265199280e34c75aab93c8800ab0b024f3f0e12f720d",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "dde11536da6423196243b9789d41d4330a2ad24e4c97dfac88d224189de8d696",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/dde11536da642319.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 115,
+      "source_sha256": "dde11536da6423196243b9789d41d4330a2ad24e4c97dfac88d224189de8d696",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "dde36caaa3484eca5ce8290f756a17d7e19ee9def8cba2a247cc3782a4dfb735",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/dde36caaa3484eca.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 91,
+      "source_sha256": "dde36caaa3484eca5ce8290f756a17d7e19ee9def8cba2a247cc3782a4dfb735",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "dfcc8697ab6524a02f45fed35b076b34ce3d0744de44879df8924bad0c74fe49",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/dfcc8697ab6524a0.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 147,
+      "source_sha256": "dfcc8697ab6524a02f45fed35b076b34ce3d0744de44879df8924bad0c74fe49",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "e01723d95d30480d763f0f6eff9d9ed6406e07548537aefcf6ba545529a49b9e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/e01723d95d30480d.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 120,
+      "source_sha256": "e01723d95d30480d763f0f6eff9d9ed6406e07548537aefcf6ba545529a49b9e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "e22f03cad163970246083d7def3e386c1e0e9b2491568a0da600ca5d989b8c89",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cm_cassava_mosaic/e22f03cad1639702.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 88,
+      "source_sha256": "e22f03cad163970246083d7def3e386c1e0e9b2491568a0da600ca5d989b8c89",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "e413203b3d03bf09f5e2fe5832e30f3da91d3e24993feab74d0a26a6ad7a85b6",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/e413203b3d03bf09.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 58,
+      "source_sha256": "e413203b3d03bf09f5e2fe5832e30f3da91d3e24993feab74d0a26a6ad7a85b6",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "e54cb57849d8c19751143ab0b3604c90e781fadba5899c14f198cb2ad10cda4e",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/e54cb57849d8c197.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 122,
+      "source_sha256": "e54cb57849d8c19751143ab0b3604c90e781fadba5899c14f198cb2ad10cda4e",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "e8034603da1e3fac39f984befd8c87cadc1739eb0670e99e67fb2c4df5fa2780",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/e8034603da1e3fac.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 80,
+      "source_sha256": "e8034603da1e3fac39f984befd8c87cadc1739eb0670e99e67fb2c4df5fa2780",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "ea506be986c0f9b94ef903597bf6404b1005be1c7b5e48a07c44f3035ee96309",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/ea506be986c0f9b9.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 1,
+      "source_sha256": "ea506be986c0f9b94ef903597bf6404b1005be1c7b5e48a07c44f3035ee96309",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "eb495b9536bba3c1699a5f0de3f366128941062d8ef3baa264309c47f34b8b8d",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/eb495b9536bba3c1.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 98,
+      "source_sha256": "eb495b9536bba3c1699a5f0de3f366128941062d8ef3baa264309c47f34b8b8d",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "ec58b29e3d7c092f9f79166c62c9df2cdf47dc90502edadf6c445178588984ed",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/ec58b29e3d7c092f.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 66,
+      "source_sha256": "ec58b29e3d7c092f9f79166c62c9df2cdf47dc90502edadf6c445178588984ed",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "edb4895bbdf6e9b11fa66aa2d0bb31c0f5a9494f23cbce15f234b8fb5c489f99",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/edb4895bbdf6e9b1.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 53,
+      "source_sha256": "edb4895bbdf6e9b11fa66aa2d0bb31c0f5a9494f23cbce15f234b8fb5c489f99",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "edb794840ef6070383e38b5d8f962eac967baea2b6e6903a9b701615ed4cc530",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/edb794840ef60703.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 67,
+      "source_sha256": "edb794840ef6070383e38b5d8f962eac967baea2b6e6903a9b701615ed4cc530",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "ef4bc69c7e4bad251667e3f1824cdc9d9b6ba6582dba75e3e0614b361c3a253a",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/ef4bc69c7e4bad25.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 65,
+      "source_sha256": "ef4bc69c7e4bad251667e3f1824cdc9d9b6ba6582dba75e3e0614b361c3a253a",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "f1f58791aac2c563eb2f73dffd55e43ee8c2c95d47eb7d054abb5bc15e482efc",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/f1f58791aac2c563.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 152,
+      "source_sha256": "f1f58791aac2c563eb2f73dffd55e43ee8c2c95d47eb7d054abb5bc15e482efc",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "f2510a3daa1b2759d0f44e8f8d0c297bc4cb6a714dfef694602f8c7b4f007166",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_healthy_leaf/f2510a3daa1b2759.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 205,
+      "source_sha256": "f2510a3daa1b2759d0f44e8f8d0c297bc4cb6a714dfef694602f8c7b4f007166",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "f27fd5861d41b450e17f1a82a7e5d015d287b092459a6dea3f93ae742bf2c667",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/f27fd5861d41b450.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 183,
+      "source_sha256": "f27fd5861d41b450e17f1a82a7e5d015d287b092459a6dea3f93ae742bf2c667",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "f3d998fcb7bf00a3944298cd70f5ae160c042be904a0f629039da7cb5452696e",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/f3d998fcb7bf00a3.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 51,
+      "source_sha256": "f3d998fcb7bf00a3944298cd70f5ae160c042be904a0f629039da7cb5452696e",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "f5e1dbd32df49d4367e2c5c082d8e455a76e371a05eaa77593edcc783550a019",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/f5e1dbd32df49d43.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 118,
+      "source_sha256": "f5e1dbd32df49d4367e2c5c082d8e455a76e371a05eaa77593edcc783550a019",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "f642ea4f5b8b71d1dda14943bff662540e028d79d9cde570547402ba6df033e9",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/f642ea4f5b8b71d1.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 159,
+      "source_sha256": "f642ea4f5b8b71d1dda14943bff662540e028d79d9cde570547402ba6df033e9",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "f7677267b6ed3c464742723215e0abb8e8b57a2525a345e80703fcb00fd70494",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cb_cassava_blight/f7677267b6ed3c46.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 8,
+      "source_sha256": "f7677267b6ed3c464742723215e0abb8e8b57a2525a345e80703fcb00fd70494",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "f78962fae62815d8779ea808aec10a9b50af450870461352af5d1a817012f5f1",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_healthy_leaf/f78962fae62815d8.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 168,
+      "source_sha256": "f78962fae62815d8779ea808aec10a9b50af450870461352af5d1a817012f5f1",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "fa8d7866e7169614daf1cd8d35f0d746154801f8f4a6e681879f5459ef372971",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/fa8d7866e7169614.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 76,
+      "source_sha256": "fa8d7866e7169614daf1cd8d35f0d746154801f8f4a6e681879f5459ef372971",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "fabe1e48a2466b7516f54f555180d9d4097c89c98da2e7f1d380c119318e8514",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_healthy_leaf/fabe1e48a2466b75.jpg",
+      "source_label": "cassava_healthy_leaf",
+      "source_label_id": 2,
+      "source_row": 139,
+      "source_sha256": "fabe1e48a2466b7516f54f555180d9d4097c89c98da2e7f1d380c119318e8514",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "fb8eb61eb2a20de9586ee0987157db9ddee515fa37516dd5c7ee936494f08d86",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/fb8eb61eb2a20de9.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 40,
+      "source_sha256": "fb8eb61eb2a20de9586ee0987157db9ddee515fa37516dd5c7ee936494f08d86",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "fb9c55572732ee8ccf8a455957c6983798108eb7dca005e3ab696bc11474bc66",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/fb9c55572732ee8c.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 90,
+      "source_sha256": "fb9c55572732ee8ccf8a455957c6983798108eb7dca005e3ab696bc11474bc66",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "fc2b0e1935aaaaaacbcceeb5d8aade47731cc7bed2f84edda5740bb0b6473f03",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cb_cassava_blight/fc2b0e1935aaaaaa.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 10,
+      "source_sha256": "fc2b0e1935aaaaaacbcceeb5d8aade47731cc7bed2f84edda5740bb0b6473f03",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "fcc914fae1ac5bbcdccafd15e22306db2ef801c5b8e33aeea12b38d804f01c2a",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cm_cassava_mosaic/fcc914fae1ac5bbc.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 74,
+      "source_sha256": "fcc914fae1ac5bbcdccafd15e22306db2ef801c5b8e33aeea12b38d804f01c2a",
+      "split": "validation"
+    },
+    {
+      "duplicate_group": "fe1fc227afedfa1c293d18581c0d503245b63766925818e46a456c42a5ec9a1d",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/fe1fc227afedfa1c.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 128,
+      "source_sha256": "fe1fc227afedfa1c293d18581c0d503245b63766925818e46a456c42a5ec9a1d",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "fe1fe58698ef160bc35805aff8af1cc7e5061c084c7a518a4ef87522dd930805",
+      "path": "data/processed/hf-crop-baselines/cassava/test/cassava_cb_cassava_blight/fe1fe58698ef160b.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 9,
+      "source_sha256": "fe1fe58698ef160bc35805aff8af1cc7e5061c084c7a518a4ef87522dd930805",
+      "split": "test"
+    },
+    {
+      "duplicate_group": "feebb8ece92f247836d274aa2714388a3b5183665234814fa0bde651fca27ecd",
+      "path": "data/processed/hf-crop-baselines/cassava/train/cassava_cm_cassava_mosaic/feebb8ece92f2478.jpg",
+      "source_label": "cassava_cm_cassava_mosaic",
+      "source_label_id": 1,
+      "source_row": 64,
+      "source_sha256": "feebb8ece92f247836d274aa2714388a3b5183665234814fa0bde651fca27ecd",
+      "split": "train"
+    },
+    {
+      "duplicate_group": "ff95310d328b65966b70f408dbcee7f07c127a71c401b33dfc9fda9cb37c0613",
+      "path": "data/processed/hf-crop-baselines/cassava/validation/cassava_cb_cassava_blight/ff95310d328b6596.jpg",
+      "source_label": "cassava_cb_cassava_blight",
+      "source_label_id": 0,
+      "source_row": 28,
+      "source_sha256": "ff95310d328b65966b70f408dbcee7f07c127a71c401b33dfc9fda9cb37c0613",
+      "split": "validation"
+    }
+  ],
+  "sampled_rows": 228,
+  "schema_version": "1",
+  "source_archive_path": "data/raw/hf-crop-baselines/cassava/images/selected-source-images.tar",
+  "source_archive_sha256": "fe9cb61de71405a81bfe92c52bda1f37073fef4f715981c5b14c86b5c7acfa41",
+  "source_class_counts": {
+    "0": 49,
+    "1": 88,
+    "2": 91
+  },
+  "source_files": [
+    {
+      "path": "data/train-00000-of-00001.parquet",
+      "sha256": "4086b8fffb07b2fe2f0b5a83a2c166f14cc42c52896b23c040daff3ded319d3a"
+    }
+  ],
+  "source_rows": 228,
+  "source_url": "https://data.mendeley.com/datasets/3832tx2cb2/1",
+  "split_counts": {
+    "test": 36,
+    "train": 158,
+    "validation": 34
+  },
+  "split_manifest_path": "data/splits/hf-crop-baselines/cassava.json",
+  "split_manifest_sha256": "3672a8d067af5023672cb0216ae7ebb4c2754eb94a4f2a3eaefc70899a0454d7",
+  "split_method": "fixed revision; deterministic class sampling; exact SHA-256 and dHash <=4 groups held within split",
+  "used_class_counts": {
+    "cassava_cb_cassava_blight": 49,
+    "cassava_cm_cassava_mosaic": 88,
+    "cassava_healthy_leaf": 91
+  },
+  "used_images": 228
+}

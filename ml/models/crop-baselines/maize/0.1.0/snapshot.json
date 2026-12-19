@@ -1,0 +1,19 @@
+{
+  "architecture": "MobileNetV3-Small transfer learning",
+  "artifact_sha256": "1b6ff94a25dcabe099e9f7f93d8adac47d5eb8661dccad01d2d9267060c14e11",
+  "crop": "maize",
+  "dataset_archive_sha256": "df9151b2c2b0a003d7dcd97d7ead813c4f8beb0594166e88dce6ecf8fbea8a13",
+  "dataset_id": "InriaXagriscienceFM/maize_corn_corn_leaf_disease_detection",
+  "dataset_version": "ef1018c443a8c34d1460ad54268e74b9c5802b01",
+  "evaluation_metrics": {
+    "accuracy": 0.7888888888888889,
+    "loss": 0.44250704381201,
+    "macro_f1": 0.7504489363312893
+  },
+  "model_id": "agritalk-maize-mobilenet-v3-small",
+  "preprocessing_version": "imagenet-mobilenet-v3-small-v1",
+  "schema_version": "1",
+  "seed": 42,
+  "split_manifest_sha256": "149e11e8fd98a58ed9e571210fe53f8ad54c44d0ff8dc33aa07b2475378600fa",
+  "version": "0.1.0"
+}
