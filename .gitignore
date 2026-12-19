@@ -20,6 +20,7 @@ mobile/.packages
 mobile/ios/Pods/
 mobile/ios/.symlinks/
 mobile/android/.gradle/
+mobile/android/.kotlin/
 mobile/android/local.properties
 
 # Python caches and local environments
