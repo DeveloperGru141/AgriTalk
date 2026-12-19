@@ -30,9 +30,9 @@ See the [MVP readiness audit](docs/engineering/mvp-readiness-audit.md), [evidenc
 
 ## Motion explainer
 
-The explainer walks through the communication gap, familiar-language input, follow-up questions, farmer context, structured case details, and how clearer notes can support a farmer-adviser conversation. It closes with the prototype's limits. The phone conversation is scripted; it is not live mobile agent output. The full [storyboard and narration script](docs/media/agritalk-motion-storyboard.md) are included.
+The explainer walks through the communication gap, familiar-language input, follow-up questions, farmer context, structured case details, and how clearer notes can support a farmer-adviser conversation. It closes with the prototype's limits. The clip has a YarnGPT Idera voiceover; the phone conversation is scripted, not live mobile agent output. The [storyboard and narration](docs/media/agritalk-motion-storyboard.md) and [animation brief](docs/media/agritalk-higgsfield-brief.md) are included. The current picture is the repository's local motion render; LottieFiles Creator tools were unavailable in this Codex session, and the fallback motion-design workflow's Higgsfield tools were also unavailable.
 
-[Play or download the 41-second motion video](docs/media/agritalk-demo-motion.mp4)
+[Play or download the 62-second motion video](docs/media/agritalk-demo-motion.mp4)
 
 ![AgriTalk dark sage conversation preview](docs/media/agritalk-demo-poster.png)
 

@@ -1,6 +1,6 @@
 # AgriTalk motion explainer storyboard
 
-**Length:** 40.6 seconds · **Format:** 1280 × 720, 24 fps · **Style:** dark sage, warm field light, restrained movement
+**Length:** 62.3 seconds · **Format:** 1280 × 720, 24 fps · **Style:** dark sage, warm field light, restrained movement
 
 ## Story
 
@@ -14,8 +14,10 @@
 
 ## Suggested narration
 
-> When a crop changes, a farmer may know what they see but not the technical words an adviser expects. AgriTalk is designed to close that communication gap. Farmers can explain a concern in familiar Nigerian English or Pidgin. The agent asks focused follow-up questions about the crop, when the change began, and how it is spreading. Farmer-confirmed crop and language preferences can add useful context. The details can be organized into a case with an optional photo, making the concern easier to revisit and share with local agricultural support. AgriTalk helps both sides understand the problem being described. It supports investigation; it does not replace an adviser or provide approved diagnosis and treatment guidance.
+> Every crop concern begins with what a farmer notices. But when a farmer and an adviser use different words, useful details can be missed. AgriTalk is designed to bridge that communication gap. Farmers can describe what they see in Nigerian English or Pidgin. The agent asks focused follow-up questions: which crop, when the change began, and whether it is spreading. Crop choices and farmer-confirmed preferences add context. The details can form a clearer case with an optional photo, ready to revisit or share with local agricultural support. The aim is better understanding and more useful next questions. AgriTalk supports investigation; it does not replace an adviser or provide approved diagnosis or treatment. For cassava, maize and pepper.
 
 ## Prototype disclosure
 
 The video uses a scripted conversation to demonstrate the intended flow. In the current mobile app, the transcript button inserts sample text and replies are simulated. The mobile preview is not yet connected to authenticated voice capture, the backend agent, or case saving. Backend case and speech APIs exist separately. Crop image models remain experimental and are not presented as diagnoses.
+
+The MP4 includes a YarnGPT `idera` voiceover generated from the narration above. The background soundtrack is intentionally omitted so the explanation stays clear in a pitch room.

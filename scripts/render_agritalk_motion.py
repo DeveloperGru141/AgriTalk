@@ -158,7 +158,7 @@ def render_scene(index: int, progress: float, time_s: float) -> Image.Image:
 
 
 def render_frame(time_s: float) -> Image.Image:
-    scene_len, fade = 5.8, .62
+    scene_len, fade = 8.9, .62
     index = min(len(SCENES) - 1, int(time_s // scene_len))
     local = time_s - index * scene_len
     if index > 0 and local < fade:
@@ -171,7 +171,7 @@ def render_frame(time_s: float) -> Image.Image:
 
 def main() -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    duration = len(SCENES) * 5.8
+    duration = len(SCENES) * 8.9
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
     writer = imageio_ffmpeg.write_frames(
         str(OUT), (W, H), fps=FPS, codec="libx264", quality=8,
@@ -182,7 +182,7 @@ def main() -> None:
         t = frame_number / FPS
         writer.send(render_frame(t).tobytes())
     writer.close()
-    render_frame(8.0).save(POSTER, optimize=True)
+    render_frame(16.0).save(POSTER, optimize=True)
     print(f"Rendered {duration:.1f}s motion video: {OUT}")
     print(f"Poster: {POSTER}")
     print(f"Encoder: {ffmpeg}")
