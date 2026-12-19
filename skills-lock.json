@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "explainer-default": {
+      "commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "computedHash": "7eb04a04dde98d7e4f8ec6153588671c680ad7f999f25d21ed4f1f1ecee93da8",
+      "skillPath": "skills/explainer-default/SKILL.md",
+      "source": "Barty-Bart/motion-graphics",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

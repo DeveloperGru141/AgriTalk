@@ -1,6 +1,6 @@
 # AgriTalk motion explainer storyboard
 
-**Length:** 62.3 seconds · **Format:** 1280 × 720, 24 fps · **Style:** dark sage, warm field light, restrained movement
+**Length:** 62.3 seconds · **Format:** 1280 × 720, 24 fps · **Style:** warm Nigerian farm photography, dark sage captions, gentle camera drift
 
 ## Story
 
@@ -18,6 +18,6 @@
 
 ## Prototype disclosure
 
-The video uses a scripted conversation to demonstrate the intended flow. In the current mobile app, the transcript button inserts sample text and replies are simulated. The mobile preview is not yet connected to authenticated voice capture, the backend agent, or case saving. Backend case and speech APIs exist separately. Crop image models remain experimental and are not presented as diagnoses.
+The video uses a scripted conversation to demonstrate the intended flow. In the current mobile app, the transcript button inserts sample text and replies are simulated. The mobile preview is not yet connected to authenticated voice capture, the backend agent, or case saving. Backend case and speech APIs exist separately. Crop image models remain experimental and are not presented as diagnoses. The farmer and adviser scenes are AI-generated illustrative images, not real AgriTalk users or documentary evidence.
 
 The MP4 includes a YarnGPT `idera` voiceover generated from the narration above. The background soundtrack is intentionally omitted so the explanation stays clear in a pitch room.

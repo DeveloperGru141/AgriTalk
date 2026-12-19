@@ -40,12 +40,12 @@ The speech metrics are scoring utilities only; they do not claim any provider's 
 
 ## Inference service
 
+Copy `.env.example` to `.env.local`, then set `AGRITALK_ML_SERVICE_TOKEN` to the same random value as `VISION_SERVICE_TOKEN` in `api/.env.local` (at least 32 characters). The API should use `VISION_SERVICE_URL=http://127.0.0.1:8001`.
+
 Run the local service from `ml/`; the tracked model packages are the default and can also be selected explicitly:
 
 ```bash
-AGRITALK_MODEL_ROOT=models/crop-baselines \
-AGRITALK_ML_SERVICE_TOKEN='use-a-random-secret-of-at-least-32-characters' \
-uv run uvicorn agritalk_ml.inference.service:app_from_environment --factory --host 127.0.0.1 --port 8001
+uv run --no-sync python -m uvicorn agritalk_ml.inference.service:app_from_environment --factory --env-file .env.local --host 127.0.0.1 --port 8001
 ```
 
 The Next.js API accepts authenticated `multipart/form-data` with `crop` and `image`, enforces a 10 MB cap and per-user quota, hashes the image, then forwards only the bytes and minimal metadata to this service using a separate server-only token. The service verifies that token, the image hash and the checkpoint hash against its snapshot before inference. Responses use `experimental_prediction`, uncalibrated scores and explicit limitations. They must not be rendered as diagnoses. The pepper response specifically warns that no healthy class is represented.

@@ -24,13 +24,13 @@ Experimental image-model outputs are connected to an authenticated backend endpo
 - The approved knowledge-source registry contains no reviewed documents. The conversational agent can investigate cassava, maize and pepper cases, but image scores are not diagnoses and it must not invent pesticide or treatment advice.
 - The experimental models use pinned Hugging Face releases declaring CC BY 4.0. Maize publisher counts and upstream lineage remain unresolved; pepper imagery is from China and lacks a healthy class. Results are engineering experiments, not Nigerian field validation. Details are in the [baseline report](docs/ml/crop-baseline-evaluation.md).
 - Nigerian farm-image validation is a separate future workflow requiring documented consent, verified labels and validation-only rights. Foreign datasets do not establish Nigerian field reliability.
-- Supabase migration and security review is documented, but disposable authenticated-user integration tests have not been run. Do not treat unit tests as proof of production readiness.
+- The local API-to-ML integration check passes with a real cassava checkpoint. Supabase migration, RLS, storage, and signed-in end-to-end tests still require the dedicated disposable `SUPABASE_TEST_*` configuration and have not been run. Do not treat unit tests as proof of production readiness.
 
 See the [MVP readiness audit](docs/engineering/mvp-readiness-audit.md), [evidence source register](docs/ml/evidence-source-register.md), [dataset audit](docs/ml/dataset-audit.md), and [backend review](docs/architecture/backend-review.md) for implementation status and remaining gates.
 
 ## Motion explainer
 
-The explainer walks through the communication gap, familiar-language input, follow-up questions, farmer context, structured case details, and how clearer notes can support a farmer-adviser conversation. It closes with the prototype's limits. The clip has a YarnGPT Idera voiceover; the phone conversation is scripted, not live mobile agent output. The [storyboard and narration](docs/media/agritalk-motion-storyboard.md) and [animation brief](docs/media/agritalk-higgsfield-brief.md) are included. The current picture is the repository's local motion render; LottieFiles Creator tools were unavailable in this Codex session, and the fallback motion-design workflow's Higgsfield tools were also unavailable.
+The explainer follows a farmer noticing a crop concern, describing it in familiar language, answering focused questions, and sharing a clear case with local support. It uses cinematic farm scenes with gentle camera movement, timed titles, and a YarnGPT Idera voiceover. The farmer and adviser scenes are AI-generated illustrations, not documentary footage; the phone conversation remains a scripted preview, not live mobile agent output. The [storyboard and narration](docs/media/agritalk-motion-storyboard.md) and [animation brief](docs/media/agritalk-motion-animation-brief.md) are included. The animation was composed and exported with LottieFiles Creator using the repo's [explainer-default skill](.agents/skills/explainer-default/SKILL.md).
 
 [Play or download the 62-second motion video](docs/media/agritalk-demo-motion.mp4)
 
@@ -64,10 +64,10 @@ The three small experimental checkpoints and their versioned metadata are packag
 ```sh
 cd ml
 uv sync --extra dev --extra serve --extra training
-uv run uvicorn agritalk_ml.inference.service:app_from_environment --factory --env-file .env.local --host 127.0.0.1 --port 8001
+uv run --no-sync python -m uvicorn agritalk_ml.inference.service:app_from_environment --factory --env-file .env.local --host 127.0.0.1 --port 8001
 ```
 
-`ml/.env.local` and `api/.env.local` must contain the same random `AGRITALK_ML_SERVICE_TOKEN` / `VISION_SERVICE_TOKEN`; the API URL should be `http://127.0.0.1:8001`. The local files are ignored by Git. Image outputs are experimental model scores, never crop diagnoses.
+Copy `ml/.env.example` to `ml/.env.local`. Set `AGRITALK_ML_SERVICE_TOKEN` there to the exact same random value as `VISION_SERVICE_TOKEN` in `api/.env.local` (at least 32 characters). Keep `VISION_SERVICE_URL=http://127.0.0.1:8001` in the API config. Both local files are ignored by Git. Image outputs are experimental model scores, never crop diagnoses.
 
 Run API checks from `api/`:
 
