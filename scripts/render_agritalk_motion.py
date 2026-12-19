@@ -24,10 +24,13 @@ FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 font = lambda size, bold=False: ImageFont.truetype(FONT_BOLD if bold else FONT_REG, size)
 
 SCENES = [
-    ("A familiar voice.", "Start with what you notice, in Pidgin or English.", "VOICE FIRST", "Tell me what changed on your crop.", "My cassava leaves dey curl and turn yellow.", "Speak naturally. Agritalk listens for the details."),
-    ("Questions that clarify.", "The conversation gathers the timeline and what has changed.", "ASK & LISTEN", "When did you first notice the leaves changing?", "Na last week. E don spread to some plants.", "One follow-up at a time builds a clearer picture."),
-    ("A case takes shape.", "Crop, symptoms and context belong together.", "BUILD THE CASE", "Thanks. Is the change on a few plants or across the plot?", "Mostly the plants near the edge.", "Farmers stay in control of what they share."),
-    ("Honest about uncertainty.", "The prototype helps investigate; it does not claim a diagnosis.", "EARLY PROTOTYPE", "Add a clear photo for an adviser to review.", "Photo ready to share with an adviser.", "Cassava  ·  Maize  ·  Pepper  |  Demo UI preview"),
+    ("Every crop concern starts with a story.", "A small detail can get lost when it is hard to find the right words.", "THE COMMUNICATION GAP", "What changed on your crop?", "My maize leaves dey get spots and dry.", "Start by listening to the farmer's own words."),
+    ("Speak in the language that feels natural.", "Describe what you see in Nigerian English or Pidgin.", "FAMILIAR LANGUAGE", "No problem. Tell me in your own words.", "The spots start last week. Some leaves don dry.", "Voice-first support can make it easier to be heard."),
+    ("Good questions make details clearer.", "Follow up on crop, timing, affected plants and change over time.", "FOLLOW-UP QUESTIONS", "When did you notice? Is it spreading?", "Na last week. E dey spread small.", "Short questions turn a broad concern into useful detail."),
+    ("Keep the farmer's context in view.", "Crop choices and confirmed preferences can guide a more relevant conversation.", "FARMER CONTEXT", "You grow maize and cassava in Oyo.", "Yes. I prefer short voice replies.", "Farmer-controlled context helps the conversation feel personal."),
+    ("Turn answers into an investigation case.", "Crop, symptoms, timing and an optional photo belong together.", "STRUCTURED CASE", "Maize · leaf spots · started last week", "Photo added for review.", "A clearer case is easier to revisit and share."),
+    ("Bring farmer and adviser closer.", "Clear notes can make the next conversation more useful.", "SHARED UNDERSTANDING", "Here is what I noticed on the crop.", "We can review this with local advice.", "AgriTalk supports the conversation and local expertise."),
+    ("Clearer conversations. Better-informed next steps.", "Voice-first crop investigation for cassava, maize and pepper.", "AGRITALK MVP", "Ask · clarify · organize the concern", "Simulated mobile preview · no diagnosis", "The current mobile conversation is a scripted preview."),
 ]
 
 
@@ -80,24 +83,27 @@ def phone_panel(draw: ImageDraw.ImageDraw, scene: int, progress: float, t: float
     d = draw
     d.text((x0 + 34, y0 + 48), "‹", font=font(34, True), fill=TEXT)
     d.text((x0 + 82, y0 + 53), "Crop investigation", font=font(18, True), fill=TEXT)
-    d.text((x0 + 82, y0 + 79), "Cassava  ·  demo conversation", font=font(12), fill=MUTED)
+    d.text((x0 + 82, y0 + 79), "Maize  ·  demo conversation", font=font(12), fill=MUTED)
     rounded(d, (x0 + 22, y0 + 119, x1 - 22, y0 + 157), 13, (49, 39, 30))
     d.text((x0 + 36, y0 + 131), "SIMULATED PREVIEW  ·  NO DIAGNOSIS", font=font(10, True), fill=(228, 185, 142))
 
     bubble_y = y0 + 185
-    rounded(d, (x0 + 24, bubble_y, x0 + 300, bubble_y + 94), 18, PANEL)
-    fit_text(d, SCENES[scene][3], (x0 + 40, bubble_y + 15), font(14), TEXT, 238, 6)
-    bubble_y += 112
-    rounded(d, (x0 + 107, bubble_y, x1 - 24, bubble_y + 90), 18, (53, 69, 52))
-    fit_text(d, SCENES[scene][4], (x0 + 122, bubble_y + 15), font(14), TEXT, 232, 6)
-    if scene >= 1:
-        bubble_y += 108
-        rounded(d, (x0 + 24, bubble_y, x0 + 310, bubble_y + 108), 18, PANEL)
-        fit_text(d, "I hear you. When did you first notice the changes?", (x0 + 40, bubble_y + 15), font(13), TEXT, 246, 5)
-    if scene == 3:
-        bubble_y += 120
-        rounded(d, (x0 + 24, bubble_y, x1 - 24, bubble_y + 58), 15, (41, 46, 39), outline=(76, 88, 72))
-        d.text((x0 + 42, bubble_y + 19), "＋   Photo ready for adviser review", font=font(12), fill=(194, 207, 187))
+    rounded(d, (x0 + 24, bubble_y, x0 + 315, bubble_y + 92), 18, PANEL)
+    fit_text(d, SCENES[scene][3], (x0 + 40, bubble_y + 14), font(13), TEXT, 253, 5)
+    bubble_y += 108
+    rounded(d, (x0 + 102, bubble_y, x1 - 24, bubble_y + 86), 18, (53, 69, 52))
+    fit_text(d, SCENES[scene][4], (x0 + 117, bubble_y + 13), font(13), TEXT, 224, 5)
+    if scene in (3, 4, 5):
+        summary_y = bubble_y + 101
+        rounded(d, (x0 + 24, summary_y, x1 - 24, summary_y + 74), 15, (41, 46, 39), outline=(76, 88, 72))
+        summary = (
+            "Farm context  ·  Maize  ·  Cassava" if scene == 3 else
+            "Case notes  ·  leaf spots  ·  1 week" if scene == 4 else
+            "Next step  ·  review with local adviser"
+        )
+        fit_text(d, summary, (x0 + 39, summary_y + 14), font(12, True), (194, 207, 187), 258, 4)
+        if scene == 4:
+            d.text((x0 + 39, summary_y + 49), "＋   Optional photo attached", font=font(11), fill=MUTED)
 
     # Floating composer; solid tonal surface avoids expensive glass blur.
     composer_y = y1 - 86
@@ -129,18 +135,20 @@ def render_scene(index: int, progress: float, time_s: float) -> Image.Image:
     d.text((145, 107), "FIELD NOTES  /  VOICE FIRST", font=font(10, True), fill=MUTED)
 
     title, subtitle, tag, _, _, footer = SCENES[index]
-    label_alpha = int(255 * easing)
-    label_color = (*SAGE, label_alpha)
-    d.text((84 + int((1 - easing) * 18), 222), tag, font=font(12, True), fill=label_color)
-    title_y = fit_text(d, title, (84 + int((1 - easing) * 22), 260), font(48, True), TEXT, 590, 6)
-    fit_text(d, subtitle, (86 + int((1 - easing) * 22), title_y + 10), font(21), MUTED, 555, 11)
+    label_p = min(1, p / .48)
+    text_p = min(1, max(0, (p - .08) / .72))
+    text_ease = 1 - (1 - text_p) ** 3
+    label_color = (*SAGE, int(255 * label_p))
+    d.text((84 + int((1 - label_p) * 18), 222), tag, font=font(12, True), fill=label_color)
+    title_y = fit_text(d, title, (84 + int((1 - text_ease) * 22), 260), font(46, True), TEXT, 590, 6)
+    fit_text(d, subtitle, (86 + int((1 - text_ease) * 22), title_y + 10), font(20), MUTED, 555, 11)
 
     # Process ribbon gives the walkthrough a clear narrative.
-    items = [("01", "Speak"), ("02", "Clarify"), ("03", "Follow up")]
+    items = [("01", "Speak"), ("02", "Clarify"), ("03", "Share")]
     y = 530
     for i, (n, label) in enumerate(items):
         x = 86 + i * 205
-        active = (index == 0 and i == 0) or (index in (1, 2) and i == 1) or (index == 3 and i == 2)
+        active = (index in (0, 1) and i == 0) or (index in (2, 3) and i == 1) or index >= 4 and i == 2
         d.ellipse((x, y, x + 34, y + 34), fill=SAGE if active else (37, 42, 37))
         d.text((x + 8, y + 8), n, font=font(11, True), fill=BG if active else MUTED)
         d.text((x + 45, y + 8), label, font=font(14, True), fill=TEXT if active else MUTED)
@@ -150,20 +158,20 @@ def render_scene(index: int, progress: float, time_s: float) -> Image.Image:
 
 
 def render_frame(time_s: float) -> Image.Image:
-    scene_len, fade = 4.8, .55
-    index = min(3, int(time_s // scene_len))
+    scene_len, fade = 5.8, .62
+    index = min(len(SCENES) - 1, int(time_s // scene_len))
     local = time_s - index * scene_len
     if index > 0 and local < fade:
         old = render_scene(index - 1, 1, time_s)
         new = render_scene(index, local / fade, time_s)
         blend = 1 - (1 - local / fade) ** 3
         return Image.blend(old, new, blend)
-    return render_scene(index, min(1, local / .45), time_s)
+    return render_scene(index, min(1, local / .5), time_s)
 
 
 def main() -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    duration = len(SCENES) * 4.8
+    duration = len(SCENES) * 5.8
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
     writer = imageio_ffmpeg.write_frames(
         str(OUT), (W, H), fps=FPS, codec="libx264", quality=8,
@@ -174,7 +182,7 @@ def main() -> None:
         t = frame_number / FPS
         writer.send(render_frame(t).tobytes())
     writer.close()
-    render_frame(3.0).save(POSTER, optimize=True)
+    render_frame(8.0).save(POSTER, optimize=True)
     print(f"Rendered {duration:.1f}s motion video: {OUT}")
     print(f"Poster: {POSTER}")
     print(f"Encoder: {ffmpeg}")

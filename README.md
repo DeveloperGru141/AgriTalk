@@ -28,11 +28,11 @@ Experimental image-model outputs are connected to an authenticated backend endpo
 
 See the [MVP readiness audit](docs/engineering/mvp-readiness-audit.md), [evidence source register](docs/ml/evidence-source-register.md), [dataset audit](docs/ml/dataset-audit.md), and [backend review](docs/architecture/backend-review.md) for implementation status and remaining gates.
 
-## Motion preview
+## Motion explainer
 
-A short animated walkthrough of the mobile conversation concept is included in the repository. The clip is an illustrative UI preview; the farmer replies shown in it are scripted, not live agent output.
+The explainer walks through the communication gap, familiar-language input, follow-up questions, farmer context, structured case details, and how clearer notes can support a farmer-adviser conversation. It closes with the prototype's limits. The phone conversation is scripted; it is not live mobile agent output. The full [storyboard and narration script](docs/media/agritalk-motion-storyboard.md) are included.
 
-[Play or download the 19-second motion video](docs/media/agritalk-demo-motion.mp4)
+[Play or download the 41-second motion video](docs/media/agritalk-demo-motion.mp4)
 
 ![AgriTalk dark sage conversation preview](docs/media/agritalk-demo-poster.png)
 
