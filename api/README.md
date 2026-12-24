@@ -1,6 +1,6 @@
 # Agritalk API
 
-Next.js App Router service for authenticated farmer data, bounded crop investigations, reviewed evidence retrieval, farmer-confirmed memory, speech transcription and synthesis. The Python ML project remains independent. No frontend screens are implemented here.
+Next.js App Router API for authenticated farmer data, bounded crop investigations, reviewed evidence retrieval, farmer-confirmed memory, speech transcription and synthesis. It also brokers authenticated image-analysis requests to the independent Python ML service. The responsive Next.js web experience is the next client milestone.
 
 ## Runtime configuration
 
@@ -39,7 +39,7 @@ The farmer-facing runtime does not use a service-role key. Profile, knowledge an
 | `POST /api/v1/speech/transcribe` | Authenticated Groq Whisper transcription from multipart `audio` and optional `language=pidgin\|english`; transcript is returned as editable text and audio is not persisted. |
 | `POST /api/v1/speech/synthesize` | Authenticated YarnGPT TTS. Body: `{ "text": "...", "language": "pidgin" }`; returns MP3 audio bytes. |
 
-The canonical farmer-facing crop registry is `src/modules/crops/crop-capabilities.ts`: maize, cassava, tomato, rice, yam and pepper. This means the agent can investigate a farmer's report conversationally; it does not imply approved evidence or image diagnosis. Evidence coverage is currently unavailable and image analysis is disabled for all six crops. Flutter uses its shared `Crop` enum for request validation, with a unit test covering all six values.
+The canonical farmer-facing crop registry is `src/modules/crops/crop-capabilities.ts`. The agent can investigate reports conversationally. Approved evidence coverage is currently unavailable. Experimental image-model scores are available for cassava, maize and pepper through the authenticated vision route and are not diagnoses. The upcoming web client should use the API crop registry and typed request contracts.
 
 The agent only returns an assessment when it cites reviewed evidence that was actually retrieved. `rag/knowledge-ingestion.ts` validates source approval/reuse rights and prepares bounded chunks with document hash and section/page provenance. `SupabaseKnowledgeIngestionRepository` writes source metadata and all chunks atomically through a service-role-only database RPC. The linked knowledge registry still needs real, reviewed agricultural records before the agent can offer evidence-backed assessments. Semantic embeddings are deferred pending model/language evaluation.
 
@@ -78,5 +78,5 @@ npm run build
 - Run the disposable-project integration test for the atomic writer, then populate RAG only with individually approved source documents; add embeddings and pgvector after selecting/evaluating a model.
 - Build a consented Pidgin/code-switch benchmark and evaluate transcript edit rate, WER, crop-term recall, noise, latency and cost.
 - Run live farmer-memory Auth/RLS integration tests against a disposable Supabase project.
-- Do not add ML inference until candidate data rights, provenance, archive contents and Nigerian evaluation are cleared.
+- Continue dataset governance and Nigerian field validation before making any crop model production claims.
 - Add redacted request-correlated observability and storage ownership checks before service calls.
